@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "id": "theme-variant-audit",
+  "title": "Theme variants and semantic color role audit",
+  "category": "ui-ux",
+  "subcategory": "design system",
+  "description": "Retain existing light/dark semantic color roles and contrast when improving visual hierarchy.",
+  "explanation": "Inspect actual variant providers, root attributes, CSS variables and computed colors. A token name alone does not prove the effective color or contrast. Prefer adjusting semantic component usage and spacing; if changing tokens, review every affected consumer and all relevant states.",
+  "tags": [
+    "light dark",
+    "theme",
+    "color roles",
+    "contrast",
+    "design tokens"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "Tailwind CSS"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing design systems",
+    "Dark mode",
+    "Component polish"
+  ],
+  "avoid_when": [
+    "Unverified global color replacement"
+  ],
+  "steps": [
+    "Identify theme mechanism and actual computed color roles.",
+    "Check foreground/background pairs for actions, focus, errors and text.",
+    "Use existing semantic classes and preserve theme switch.",
+    "Test light, dark, high contrast where relevant and local component states."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Avoid duplicating theme state or heavy re-rendering."
+  ],
+  "accessibility": [
+    "Never rely solely on color to communicate state."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "design-adaptation-contract",
+    "design-tokens",
+    "reduced-motion"
+  ]
+}

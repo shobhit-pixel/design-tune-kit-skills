@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "semantic-form",
+  "title": "Accessible validation and resilient forms",
+  "category": "components",
+  "subcategory": "forms",
+  "description": "Build forms with explicit labels, clear errors, safe submission and recoverable states.",
+  "explanation": "Use native input types and visible labels; validate format client-side for feedback, but enforce security and validation on the server. Prevent accidental duplicate submits without trapping the user, preserve input on network error, and distinguish pending server success from confirmed completion.",
+  "tags": [
+    "forms",
+    "validation",
+    "accessibility",
+    "errors",
+    "contact"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "HTML",
+    "React"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Appointment inquiry",
+    "Account forms",
+    "Checkout"
+  ],
+  "avoid_when": [
+    "Collecting unnecessary personal data"
+  ],
+  "steps": [
+    "Define minimum required data and backend contract.",
+    "Associate labels and field errors with inputs.",
+    "Include submitting, failure, retry and confirmed states.",
+    "Exercise keyboard, mobile and failed network submissions."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Avoid per-keystroke network calls; debounce optional lookups."
+  ],
+  "accessibility": [
+    "Use inline errors and summary focus for multi-field error cases.",
+    "Never rely only on placeholder or color."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "hospital-service-hero",
+    "dashboard-state",
+    "accessible-dialog"
+  ]
+}

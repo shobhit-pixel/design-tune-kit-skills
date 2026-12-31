@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "design-review-gates",
+  "title": "Functional preservation gates for visual-only changes",
+  "category": "frontend",
+  "subcategory": "quality",
+  "description": "Use observed behavior and explicit acceptance checks to prevent silent regressions from aesthetic changes.",
+  "explanation": "Record priority journey inputs, outputs, routes, state transitions and existing errors before the edit. After the change, rerun the same tests and inspect code diffs. Static profile comparisons can identify absent tokens or dependencies but cannot prove functionality. Preserve handling, validation, auth and API contracts unless explicitly in scope.",
+  "tags": [
+    "functional regression",
+    "preservation",
+    "qa",
+    "state",
+    "verification"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Playwright",
+    "React",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing project tuning",
+    "Design changes"
+  ],
+  "avoid_when": [
+    "Claiming functionality solely from screenshots"
+  ],
+  "steps": [
+    "Record baseline build and known failures.",
+    "Preserve handlers/props/route contracts and data schemas.",
+    "Compare before/after rendered workflows, not only visual surfaces.",
+    "Check git diff for unrelated changes and unexpected dependency updates.",
+    "Label unperformed testing and resolve new failures."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Reuse existing tests and target meaningful paths."
+  ],
+  "accessibility": [
+    "Exercise form errors, focus restoration and reduced motion."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "existing-project-audit",
+    "layout-visual-regression",
+    "semantic-form",
+    "dashboard-state"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "id": "accessible-dialog",
+  "title": "Accessible modal and focus restoration",
+  "category": "accessibility",
+  "subcategory": "dialog",
+  "description": "Use a native modal dialog or a verified primitive with keyboard focus, Escape and explicit close.",
+  "explanation": "Modal opening should move focus to an appropriate inside control, isolate background interactions, and restore focus to the invoking element on close when still present. Use a nonmodal panel if background interaction is required. Test actual assistive tech and keyboard behavior rather than assuming attributes guarantee accessibility.",
+  "tags": [
+    "dialog",
+    "focus",
+    "keyboard",
+    "modal",
+    "a11y"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "HTML",
+    "JavaScript",
+    "React"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Preferences",
+    "Confirmation",
+    "Small focused task"
+  ],
+  "avoid_when": [
+    "Long multi-page workflow",
+    "Nonblocking notifications"
+  ],
+  "steps": [
+    "Use dialog.showModal or a tested library primitive.",
+    "Include a descriptive heading, close button and accessible labeling.",
+    "Restore focus deliberately on close.",
+    "Exercise Tab, Shift+Tab, Escape and repeated open/close."
+  ],
+  "examples": [
+    {
+      "id": "native-dialog",
+      "path": "examples/web/dialog.html",
+      "language": "html",
+      "license": "MIT",
+      "description": "Self-contained native modal and focus restoration"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Avoid animating layout while focus changes."
+  ],
+  "accessibility": [
+    "Retain keyboard access and visible labels.",
+    "Do not manually hide focusable focused elements."
+  ],
+  "browser_support": "Native dialog support varies by older browser; test platform accessibility and fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "semantic-form",
+    "dashboard-state",
+    "button-feedback"
+  ]
+}

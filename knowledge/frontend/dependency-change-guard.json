@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "dependency-change-guard",
+  "title": "Guard framework and dependency drift during design changes",
+  "category": "frontend",
+  "subcategory": "architecture",
+  "description": "Prevent unnecessary framework migrations, duplicate packages and breaking component API changes during visual tuning.",
+  "explanation": "A design enhancement should normally reuse what the project already depends on. Manifests are evidence rather than a complete import graph, so inspect actual component imports and versions. New dependencies require explicit approval and justification; preserve lockfile, deployment and existing rendering strategy.",
+  "tags": [
+    "dependencies",
+    "framework",
+    "migration",
+    "lockfile",
+    "existing project"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "React",
+    "Vue",
+    "Vite",
+    "Next.js"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing apps",
+    "Design system enhancement"
+  ],
+  "avoid_when": [
+    "Approved product architecture migration"
+  ],
+  "steps": [
+    "Inspect package manifest and lockfile; compare actual imports.",
+    "Match proposal to installed components and APIs.",
+    "Prefer small CSS/variant enhancements without new packages.",
+    "If a dependency is necessary, explain cost, licensing and alternatives before approval.",
+    "Review manifest/lockfile diff and rerun build/tests."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Minimize bundle and duplicate runtime costs."
+  ],
+  "accessibility": [
+    "Do not replace accessible primitives with weaker visual wrappers."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "existing-project-audit",
+    "motion-compatibility",
+    "dashboard-state"
+  ]
+}

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessible dialog</title>
+<style>body{font:1rem/1.5 system-ui;padding:2rem}button{font:inherit;padding:.6rem 1rem}dialog{max-width:min(28rem,90vw);border:1px solid #8ba0a0;border-radius:.8rem;padding:1.6rem}dialog::backdrop{background:#1a2633a0}button:focus-visible{outline:3px solid #2058b2}</style>
+<button id="open">Edit preferences</button>
+<dialog id="prefs" aria-labelledby="title"><h2 id="title">Preferences</h2><form method="dialog"><label><input type="checkbox" name="digest"> Weekly summary</label><p><button value="cancel">Close</button></p></form></dialog>
+<script>
+const opener=document.querySelector('#open');
+const dialog=document.querySelector('#prefs');
+opener.addEventListener('click',()=>{if(!dialog.open)dialog.showModal()});
+dialog.addEventListener('close',()=>opener.focus());
+</script></html>

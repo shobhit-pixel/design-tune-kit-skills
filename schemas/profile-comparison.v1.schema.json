@@ -1,0 +1,73 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "enum": [
+        "review-required",
+        "no-detected-structural-regressions"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "before_fingerprint": {
+      "title": "Before Fingerprint",
+      "type": "string"
+    },
+    "after_fingerprint": {
+      "title": "After Fingerprint",
+      "type": "string"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "token_changes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Token Changes",
+      "type": "array"
+    },
+    "dependency_changes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Dependency Changes",
+      "type": "array"
+    },
+    "files_added": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Files Added",
+      "type": "array"
+    },
+    "files_not_in_after_snapshot": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Files Not In After Snapshot",
+      "type": "array"
+    },
+    "note": {
+      "title": "Note",
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "before_fingerprint",
+    "after_fingerprint",
+    "warnings",
+    "token_changes",
+    "dependency_changes",
+    "files_added",
+    "files_not_in_after_snapshot",
+    "note"
+  ],
+  "title": "ProfileComparison",
+  "type": "object"
+}

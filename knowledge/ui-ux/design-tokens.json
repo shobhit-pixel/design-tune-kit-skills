@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "design-tokens",
+  "title": "Semantic design tokens and type scale",
+  "category": "ui-ux",
+  "subcategory": "design systems",
+  "description": "Define color roles, density, typography and interaction tokens that travel across themes.",
+  "explanation": "Separate primitive values from semantic variables: surface, text, accent, border, error, focus. Use a constrained type hierarchy and spacing rhythm. Check foreground/background pairs in both themes and respect browser zoom. Document brand colors and avoid using accent color for every decoration.",
+  "tags": [
+    "tokens",
+    "palette",
+    "typography",
+    "theme",
+    "dark mode"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "React"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "App design system",
+    "Website",
+    "Brand system"
+  ],
+  "avoid_when": [
+    "One-off isolated graphic"
+  ],
+  "steps": [
+    "Inventory required roles and semantic states.",
+    "Choose palette primitives and map contextual tokens.",
+    "Define type sizes, line heights and spacing increments.",
+    "Test contrast and changed theme in component states."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use CSS custom properties rather than re-rendering all components."
+  ],
+  "accessibility": [
+    "Never use color alone for status.",
+    "Ensure visible focus and text contrast."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "editorial-grid",
+    "accessible-dialog",
+    "color-workflow"
+  ]
+}

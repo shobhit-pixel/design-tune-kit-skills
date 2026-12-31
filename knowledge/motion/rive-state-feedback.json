@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "id": "rive-state-feedback",
+  "title": "State-machine based vector animation feedback",
+  "category": "motion",
+  "subcategory": "interactive vector",
+  "description": "Connect optional interactive vector art to actual application state, not vice versa.",
+  "explanation": "If Rive or Lottie is already installed, use state machine inputs or controlled playback to mirror verified UI state. Keep success, loading and error semantics as ordinary text and accessible controls. Do not use decorative loops as the sole indicator of progress, and provide static/reduced fallback.",
+  "tags": [
+    "rive",
+    "lottie",
+    "vector motion",
+    "state",
+    "feedback"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Rive",
+    "Lottie",
+    "JavaScript"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "State feedback",
+    "Small decorative illustration"
+  ],
+  "avoid_when": [
+    "Large unlicensed animations",
+    "Hidden task status"
+  ],
+  "steps": [
+    "Model actual app state and semantic indicator.",
+    "Connect permitted animation state inputs to established UI state.",
+    "Avoid permanent offscreen loops and dispose player on unmount.",
+    "Test rapid state transitions, accessible text and reduced motion."
+  ],
+  "examples": [],
+  "animation": {
+    "trigger": "Real app state changes",
+    "initial": "Correct current semantic status",
+    "intermediate": "Optional vector transition",
+    "final": "Accurate state frame",
+    "duration": "Existing animation timing; no status delay",
+    "delay": "0; no artificial waiting",
+    "easing": "Authored state-machine transition",
+    "stagger": "None unless meaningfully sequenced",
+    "exit": "Set static or stop when hidden",
+    "interruption": "Latest state-machine input and cancel stale playback",
+    "repeated": "Latest real input wins; never queue obsolete user actions.",
+    "touch": "No pointer-only control",
+    "mobile": "Static frame under low budget",
+    "reduced_motion": "Static frame/text status",
+    "cost": "Low to medium; inspect asset/runtime",
+    "alternatives": [
+      "CSS status marker",
+      "Instant text/icon"
+    ]
+  },
+  "prompt_template": null,
+  "performance": [
+    "Lazy-load nonessential vector runtime and assets."
+  ],
+  "accessibility": [
+    "Retain live status text and controls independently."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "motion-compatibility",
+    "reduced-motion",
+    "media-cue-sync"
+  ]
+}

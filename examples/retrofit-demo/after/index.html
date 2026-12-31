@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project Studio | Task board</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="#board">Project Studio</a><button type="button" id="theme">Dark mode</button></header>
+<main id="board">
+ <section class="heading"><div><p class="eyebrow">Workspace</p><h1>Make progress visible.</h1><p class="intro">Manage the next steps in your project.</p></div><button class="primary" id="add" type="button">Add task</button></section>
+ <section class="summary" aria-label="Task overview"><article><span>All tasks</span><strong id="total">0</strong></article><article><span>Open</span><strong id="open-count">0</strong></article><article><span>Complete</span><strong id="done-count">0</strong></article></section>
+ <section class="list" aria-labelledby="list-title"><div class="list-top"><h2 id="list-title">Your tasks</h2><label>Search <input type="search" id="search" placeholder="Find tasks"></label></div><div role="group" aria-label="Filter tasks"><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="open" aria-pressed="false">Open</button><button type="button" class="filter" data-filter="done" aria-pressed="false">Complete</button></div><ul id="tasks"></ul><p id="empty" hidden>No matching tasks.</p><p id="status" class="status" role="status" aria-live="polite"></p></section>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"><form id="form"><h2 id="dialog-title">New task</h2><label for="task-name">Task name</label><input id="task-name" name="name" required maxlength="80" autocomplete="off"><div class="dialog-actions"><button type="button" id="cancel">Cancel</button><button type="submit" class="primary">Create task</button></div></form></dialog>
+<script src="app.js"></script>
+</body></html>

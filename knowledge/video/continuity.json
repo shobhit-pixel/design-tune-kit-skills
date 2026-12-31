@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "id": "continuity",
+  "title": "Character and product continuity",
+  "category": "video",
+  "subcategory": "continuity",
+  "description": "Maintain identity, costume, props, geometry, spatial direction and lighting across generated or filmed shots.",
+  "explanation": "Build a continuity sheet with authorized reference images, stable product attributes, camera direction, set elements and color anchors. Separate variable shot directions from locked subject details. Inspect frames for drift or warping; regenerate, crop, trim or composite only with clear rights and approved product references.",
+  "tags": [
+    "continuity",
+    "character consistency",
+    "product consistency",
+    "ai video"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Video generation",
+    "Editing"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Multi-shot AI video",
+    "Product films"
+  ],
+  "avoid_when": [
+    "Unapproved likeness or protected asset"
+  ],
+  "steps": [
+    "Create stable subject/product descriptors and approved reference assets.",
+    "Record continuity anchors on each shot card.",
+    "Generate or capture a test shot; compare silhouette and details.",
+    "Review joins, flicker, geometry and title legibility frame-by-frame where authorized."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use small shot batches before final rendering."
+  ],
+  "accessibility": [
+    "Keep captions and important concepts consistent across shots."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "shot-list",
+    "product-ad-workflow",
+    "video-prompting"
+  ]
+}

@@ -1,0 +1,20 @@
+:root{--clay:#9a4a2e;--slip:#f4efe9;--kiln:#2b211d;--ash:#6a5a52;--line:#d9cdc2;--sage:#dde4d8;--radius:2px;--ease:cubic-bezier(.2,.7,.2,1);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--clay:#e8a084;--slip:#1d1715;--kiln:#f3e9e1;--ash:#bfaea4;--line:#433631;--sage:#2b332b;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--slip);color:var(--kiln);font:1.0625rem/1.6 Georgia,'Times New Roman',serif}
+header,main>section{max-width:64rem;margin:auto;padding:1.25rem}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid var(--line)}
+a{color:inherit}.mark{font-weight:700;text-decoration:none}nav a{margin-left:1.25rem}
+.hero{padding-block:clamp(3rem,10vw,7rem)}.kicker{color:var(--clay);margin:0}
+h1{font-size:clamp(2.4rem,8vw,5.2rem);line-height:1;letter-spacing:-.03em;max-width:12ch;margin:.25em 0}
+h2{font-size:2rem}h3{margin:0}
+.button{display:inline-block;background:var(--clay);color:var(--slip);border:0;border-radius:var(--radius);padding:.8rem 1.4rem;font:inherit;text-decoration:none;cursor:pointer;transition:transform .16s var(--ease)}
+.button:hover{transform:translateY(-2px)}.button:active{transform:none}
+.classes{list-style:none;padding:0;border-top:1px solid var(--line)}
+.classes li{display:grid;grid-template-columns:1fr 2fr auto;gap:1rem;padding:1.4rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.classes p{margin:0}.classes span{color:var(--ash)}
+form{display:grid;gap:1rem;max-width:26rem;background:var(--sage);padding:1.5rem}
+label{display:grid;gap:.3rem}input,select{font:inherit;padding:.6rem;background:var(--slip);color:inherit;border:1px solid var(--line);border-radius:var(--radius)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}.fine{color:var(--ash);font-size:.9rem}
+@media(max-width:40rem){.classes li{grid-template-columns:1fr;gap:.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none;transform:none!important}}

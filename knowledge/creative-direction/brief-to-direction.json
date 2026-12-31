@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "id": "brief-to-direction",
+  "title": "Creative brief to three directions",
+  "category": "creative-direction",
+  "subcategory": "planning",
+  "description": "Convert an ambiguous request into a usable creative direction and acceptance criteria.",
+  "explanation": "Clarify deliverable, audience, action and constraints before choosing a visual treatment. Internally compare three contrasting directions: editorial clarity, kinetic storytelling, and restrained product-first. Choose the smallest design system that accomplishes the goal; only ask a user to choose if the choice materially changes identity, story or cost.",
+  "tags": [
+    "brief",
+    "strategy",
+    "brand",
+    "research",
+    "workflow"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [],
+  "dependencies": [],
+  "use_cases": [
+    "New project",
+    "Material redesign"
+  ],
+  "avoid_when": [
+    "Minor text change"
+  ],
+  "steps": [
+    "Record audience, outcome, content, platform and constraints.",
+    "Compare directions against audience comprehension, budget and originality.",
+    "Choose typography, color roles, signature motion and art direction.",
+    "Write acceptance criteria and identify hardest prototype."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": "Produce three distinct directions for [audience] and [goal]. Specify hierarchy, palette roles, typography, art direction, motion and practical risk; choose one and explain concrete acceptance tests.",
+  "performance": [
+    "Prototype highest-risk interaction early.",
+    "Avoid research beyond agreed scope."
+  ],
+  "accessibility": [
+    "Include accessibility, caption and motion preferences in the brief.",
+    "Do not assume inaccessible stylistic conventions are required."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "hospital-service-hero",
+    "editorial-grid",
+    "product-ad-workflow",
+    "web-video-system"
+  ]
+}

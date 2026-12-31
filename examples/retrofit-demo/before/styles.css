@@ -1,0 +1,24 @@
+:root{
+  --brand:#315f75;--surface:#f7f8f5;--panel:#ffffff;--text:#172d35;--muted:#49616b;--border:#c9d3d1;
+  --font-family:system-ui,sans-serif;--space:16px;--radius:8px;--motion-duration:180ms;--ease:ease-out;
+  color-scheme:light;
+}
+[data-theme="dark"]{--brand:#9ad8e6;--surface:#142328;--panel:#1d3037;--text:#e9f4f4;--muted:#b5ccd1;--border:#49636b;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--text);font-family:var(--font-family);line-height:1.5}
+a{color:var(--text)}button,input{font:inherit;color:inherit;border:1px solid var(--border);border-radius:var(--radius);background:var(--panel);padding:8px 12px}
+button{cursor:pointer}.primary{background:var(--brand);color:var(--surface);font-weight:650}
+.topbar,main{max-width:1040px;margin:auto;padding:var(--space)}
+.topbar{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border)}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:var(--space)}
+h1{font-size:32px;margin:0}h2{margin:0}.intro,.eyebrow{color:var(--muted)}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space);margin-block:var(--space)}
+.summary article,.list{background:var(--panel);padding:var(--space);border:1px solid var(--border);border-radius:var(--radius)}
+.summary strong{display:block;font-size:24px}.summary span{color:var(--muted)}
+.list-top{display:flex;justify-content:space-between;gap:var(--space);align-items:center;flex-wrap:wrap}
+.filter[aria-pressed="true"]{border-color:var(--brand);color:var(--brand);font-weight:700}
+ul{padding:0;list-style:none}li{display:flex;align-items:center;justify-content:space-between;gap:var(--space);padding:12px 0;border-top:1px solid var(--border)}
+dialog{background:var(--panel);color:var(--text);padding:var(--space);border:1px solid var(--border);border-radius:var(--radius);max-width:calc(100% - 32px);width:400px}dialog form{display:grid;gap:var(--space)}.dialog-actions{display:flex;justify-content:flex-end;gap:8px}
+dialog::backdrop{background:#0007}:focus-visible{outline:3px solid var(--brand);outline-offset:3px}.status{color:var(--muted)}
+@media(max-width:620px){.heading{align-items:start;flex-direction:column}.summary{grid-template-columns:1fr}.list-top label{width:100%}.list-top input{width:100%}li{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}

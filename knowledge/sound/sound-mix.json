@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "sound-mix",
+  "title": "Dialogue-first sound design and music rights",
+  "category": "sound",
+  "subcategory": "post production",
+  "description": "Plan sound cues and a clear mix from original or authorized audio; validate intelligibility and clipping.",
+  "explanation": "Separate dialogue, ambience, foley, music and effects. Preserve dialogue intelligibility with level automation and appropriate EQ/ducking, and check mono/stereo playback. Obtain exact rights for music and stock clips; don't recreate protected compositions or use unlicensed recordings. Use original audio only from approved creation methods.",
+  "tags": [
+    "sound design",
+    "music",
+    "voiceover",
+    "foley",
+    "mix"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "NLE",
+    "Audio editing"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Commercial",
+    "Website video",
+    "Motion graphics"
+  ],
+  "avoid_when": [
+    "Unlicensed assets",
+    "Autoplay sound without controls"
+  ],
+  "steps": [
+    "Inventory audio and usage rights.",
+    "Edit and clean dialogue; place ambience and foley intentionally.",
+    "Mix music under key dialogue and measure loudness for chosen platform.",
+    "Listen through end and verify captions."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use compressed web audio after preserving master."
+  ],
+  "accessibility": [
+    "Caption meaningful audio and provide controls."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "media-cue-sync",
+    "editing-pace",
+    "export-qa",
+    "web-video-system"
+  ]
+}

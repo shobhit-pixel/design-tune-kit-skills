@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "id": "editorial-grid",
+  "title": "Editorial and product-led layout",
+  "category": "web-design",
+  "subcategory": "hierarchy",
+  "description": "Use asymmetric yet aligned content grids to deliver distinct visual hierarchy without clutter.",
+  "explanation": "Choose one dominant title or image per viewport, align subordinate evidence on a predictable baseline, and intentionally use whitespace. Use a readable maximum measure and avoid treating all information as equal-weight cards. At smaller widths, order content by meaning rather than visual coordinates.",
+  "tags": [
+    "landing page",
+    "editorial",
+    "grid",
+    "typography"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Portfolio",
+    "Marketing",
+    "Product pages"
+  ],
+  "avoid_when": [
+    "Dense transactional tables"
+  ],
+  "steps": [
+    "Rank content by user need.",
+    "Set a grid with stable outer gutters, variable internal gaps and max width.",
+    "Use typography to differentiate evidence, instructions and headings.",
+    "Collapse visual columns into a meaningful mobile reading order."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use CSS Grid and Flexbox rather than layout polling."
+  ],
+  "accessibility": [
+    "Use document order matching reading order.",
+    "Keep links visible and readable."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "responsive-grid",
+    "design-tokens",
+    "brief-to-direction"
+  ]
+}

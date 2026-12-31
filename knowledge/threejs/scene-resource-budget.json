@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "scene-resource-budget",
+  "title": "Three-dimensional scene resource and draw-call budget",
+  "category": "threejs",
+  "subcategory": "performance",
+  "description": "Decide when a decorative 3D effect is justified and limit its rendering, assets and teardown cost.",
+  "explanation": "Treat 3D as optional unless the core user task is a 3D viewer. Reuse existing renderer and resource lifecycle; bound geometry complexity, textures, draw calls and device pixel ratio. For React Three Fiber avoid needless React render loops. Pause offscreen, support static fallback and dispose resources when removed.",
+  "tags": [
+    "3d",
+    "webgl",
+    "r3f",
+    "draw calls",
+    "performance"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Three.js",
+    "React Three Fiber",
+    "Babylon.js"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing 3D hero",
+    "Product viewer"
+  ],
+  "avoid_when": [
+    "Critical content in canvas",
+    "Unmeasured heavy effects"
+  ],
+  "steps": [
+    "Confirm actual installed engine and 3D task.",
+    "Measure baseline frame/render costs and asset budget.",
+    "Use shared resources and appropriate batching.",
+    "Pause/offscreen or reduce quality; dispose on unmount.",
+    "Test fallback, low-end devices and reduced motion."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Track geometry, textures and draw calls; cap rendering resolution."
+  ],
+  "accessibility": [
+    "Provide accessible equivalent content and user controls."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "webgl-lifecycle",
+    "shader-background",
+    "web-performance"
+  ]
+}

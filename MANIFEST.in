@@ -1,0 +1,4 @@
+graft knowledge
+graft examples
+include README.md LICENSE THIRD_PARTY_NOTICES.md
+global-exclude *.pyc

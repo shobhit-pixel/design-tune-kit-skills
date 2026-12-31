@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "layout-visual-regression",
+  "title": "Responsive and visual regression evidence",
+  "category": "performance",
+  "subcategory": "verification",
+  "description": "Compare actual before/after target screenshots at consistent viewport, theme, data and interaction conditions.",
+  "explanation": "A screenshot baseline is useful only when compared with the same state, content, URL, viewport and timing. Use visual differences as review evidence, not an automatic pass/fail for intentional changes. Validate overflow, reading order and actual functionality separately, especially for responsive and animated layouts.",
+  "tags": [
+    "visual regression",
+    "responsive",
+    "before after",
+    "browser qa"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Playwright",
+    "CSS",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing project enhancement",
+    "Responsive changes"
+  ],
+  "avoid_when": [
+    "Unstable data",
+    "No baseline evidence"
+  ],
+  "steps": [
+    "Capture baseline at relevant widths and theme states.",
+    "Use identical data/state and deterministic motion settings.",
+    "Review screenshot changes and assert no horizontal overflow or clipped essential controls.",
+    "Run functional path tests separately.",
+    "Investigate unexpected layout shift or focus differences."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Measure exact same conditions and track asset sizes.",
+    "Avoid huge screenshot sets without targeted purpose."
+  ],
+  "accessibility": [
+    "Check zoom, keyboard, mobile touch and accessible states."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "existing-project-audit",
+    "responsive-grid",
+    "web-performance"
+  ]
+}

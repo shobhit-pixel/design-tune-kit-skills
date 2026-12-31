@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "button-feedback",
+  "title": "Purposeful button microinteractions",
+  "category": "motion",
+  "subcategory": "feedback",
+  "description": "A subtle reversible hover and press signal confirms that a control is interactive without changing layout.",
+  "explanation": "Keep hover optional and never make important information hover-only. Use native buttons or links. Distinguish keyboard focus from decorative motion; press feedback follows input quickly and should not delay the real action.",
+  "tags": [
+    "microinteraction",
+    "hover",
+    "button",
+    "focus",
+    "transition"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Buttons",
+    "Navigation",
+    "Cards"
+  ],
+  "avoid_when": [
+    "High-stakes actions delayed by animation"
+  ],
+  "steps": [
+    "Choose normal, hover, focus, disabled and pressed visual states.",
+    "Animate transform and color without changing hit target.",
+    "Limit hover effects to fine-pointer devices.",
+    "Test fast click, keyboard and reduced motion."
+  ],
+  "examples": [
+    {
+      "id": "button-feedback-css",
+      "path": "examples/web/interaction.css",
+      "language": "css",
+      "license": "MIT",
+      "description": "Reduced-motion-aware hover and press feedback"
+    }
+  ],
+  "animation": {
+    "trigger": "Hover, focus and pointer press",
+    "initial": "Base style",
+    "intermediate": "Translate up 2px on fine-pointer hover",
+    "final": "Original state after exit",
+    "duration": "140–160 ms",
+    "delay": "0",
+    "easing": "ease-out",
+    "stagger": "none",
+    "exit": "Return promptly to base",
+    "interruption": "CSS transitions retarget from current interpolated state",
+    "repeated": "Latest input wins; never queue obsolete animations.",
+    "touch": "Press remains available; no hover dependency",
+    "mobile": "Avoid unnecessary movement on touch",
+    "reduced_motion": "No translation or duration; retain color/focus",
+    "cost": "Low; avoid expensive paint effects",
+    "alternatives": [
+      "No motion, color/focus only",
+      "WAAPI for explicit cancellation"
+    ]
+  },
+  "prompt_template": null,
+  "performance": [
+    "Avoid height/width animation and heavy blur."
+  ],
+  "accessibility": [
+    "Focus-visible outline stays intact.",
+    "No hover-only labels."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "accessible-dialog",
+    "reduced-motion",
+    "waapi-interruption"
+  ]
+}

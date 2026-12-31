@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "scroll-story-gsap",
+  "title": "GSAP ScrollTrigger lifecycle and choreography",
+  "category": "gsap",
+  "subcategory": "scroll",
+  "description": "Coordinate multiple scroll-linked reveals and clean up timeline state when routes change.",
+  "explanation": "Choose GSAP where a sequence genuinely needs shared timing, scrub or advanced orchestration. Derive start/end from layout and refresh when meaningful size changes occur. Scope selectors to a component, use matchMedia for breakpoints/preference, and revert on unmount. Do not use pinning as a substitute for content hierarchy.",
+  "tags": [
+    "gsap",
+    "scrolltrigger",
+    "scroll",
+    "timeline",
+    "cinematic"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "GSAP",
+    "JavaScript"
+  ],
+  "dependencies": [
+    "gsap"
+  ],
+  "use_cases": [
+    "Animated landing page",
+    "Scroll narrative"
+  ],
+  "avoid_when": [
+    "Low-cost static service pages",
+    "User input workflows"
+  ],
+  "steps": [
+    "Prototype static story and scroll semantics.",
+    "Register ScrollTrigger and create a scoped matchMedia context.",
+    "Use minimal transform movement and scrub based on scene progress.",
+    "Revert on teardown and verify resize, route change and rapid scroll."
+  ],
+  "examples": [
+    {
+      "id": "gsap-story",
+      "path": "examples/web/gsap-story.mjs",
+      "language": "javascript",
+      "license": "MIT",
+      "description": "Scoped ScrollTrigger with teardown"
+    }
+  ],
+  "animation": {
+    "trigger": "Scroll position enters trigger range",
+    "initial": "24px offset",
+    "intermediate": "Scrub toward settled position",
+    "final": "0px offset",
+    "duration": "Between viewport start/end positions",
+    "delay": "0",
+    "easing": "linear for scroll progress",
+    "stagger": "none",
+    "exit": "Reverse with scrolling",
+    "interruption": "Recompute trigger geometry on refresh; revert on teardown",
+    "repeated": "Latest input wins; never queue obsolete animations.",
+    "touch": "Native touch scrolling",
+    "mobile": "Static at small widths",
+    "reduced_motion": "Do not mount animation",
+    "cost": "Medium; pins and simultaneous layers raise cost",
+    "alternatives": [
+      "Native scroll timeline",
+      "Static layout"
+    ]
+  },
+  "prompt_template": null,
+  "performance": [
+    "Avoid many simultaneous pins; limit layers.",
+    "Benchmark mobile and CPU throttling."
+  ],
+  "accessibility": [
+    "Disable nonessential scene movement when reduced motion is enabled.",
+    "No forced scrolling."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "scroll-story-native",
+    "reduced-motion",
+    "web-performance"
+  ]
+}

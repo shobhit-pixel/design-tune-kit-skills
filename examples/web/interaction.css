@@ -1,0 +1,12 @@
+/* Apply to native buttons and links; no geometry-changing animation. */
+.action {
+  transition: background-color 140ms ease-out, transform 160ms ease-out;
+}
+.action:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .action:hover { transform: translateY(-2px); }
+}
+.action:active { transform: translateY(1px); }
+@media (prefers-reduced-motion: reduce) {
+  .action { transition: none; transform: none !important; }
+}

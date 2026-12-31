@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "webgl-lifecycle",
+  "title": "Three.js/WebGL scene lifecycle and static fallback",
+  "category": "threejs",
+  "subcategory": "scene architecture",
+  "description": "Build decorative 3D as an optional enhancement with resource ownership and mobile budget.",
+  "explanation": "Separate scene creation, render loop, resize and disposal. Cap DPR, avoid rendering offscreen, dispose textures, geometry and materials, and restore the static poster if context creation fails. Use actual 3D only where depth or interaction adds meaning; don't turn content into an inaccessible canvas.",
+  "tags": [
+    "threejs",
+    "webgl",
+    "3d",
+    "canvas",
+    "shader",
+    "render loop"
+  ],
+  "difficulty": "advanced",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Three.js",
+    "JavaScript"
+  ],
+  "dependencies": [
+    "three"
+  ],
+  "use_cases": [
+    "Interactive 3D hero",
+    "Product viewer",
+    "Creative portfolio"
+  ],
+  "avoid_when": [
+    "Low-end first-use tasks",
+    "Text-only content"
+  ],
+  "steps": [
+    "Make a static poster and accessible content outside canvas.",
+    "Initialize renderer only when supported; cap pixel ratio and reserve layout.",
+    "Use one render loop, resize observer and intersection observer.",
+    "Dispose resources and remove event listeners on route teardown."
+  ],
+  "examples": [
+    {
+      "id": "three-lifecycle",
+      "path": "examples/web/three-scene.mjs",
+      "language": "javascript",
+      "license": "MIT",
+      "description": "Original optional 3D scene with teardown"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use modest geometry/texture sizes; monitor GPU and CPU."
+  ],
+  "accessibility": [
+    "Canvas decorative unless it offers accessible equivalent controls.",
+    "Reduced motion uses poster."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "reduced-motion",
+    "web-performance",
+    "shader-background"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "id": "scroll-lifecycle",
+  "title": "Scroll effects that preserve route, history and native input",
+  "category": "gsap",
+  "subcategory": "scroll lifecycle",
+  "description": "Enhance scroll storytelling while preserving normal input, route restoration and animation cleanup.",
+  "explanation": "When an existing project uses ScrollTrigger, Lenis or router lifecycle hooks, follow its existing initialization, refresh and cleanup model. Never replace document scrolling with an untested global manager. Make sure jump links, back/forward restoration and focus navigation continue to work.",
+  "tags": [
+    "scroll",
+    "lenis",
+    "ScrollTrigger",
+    "route",
+    "cleanup"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "GSAP",
+    "Lenis",
+    "CSS"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Portfolio enhancement",
+    "Story section"
+  ],
+  "avoid_when": [
+    "Forms",
+    "Navigation-heavy apps",
+    "Incompatible smooth scrolling"
+  ],
+  "steps": [
+    "Inspect existing scroll container and restoration behavior.",
+    "Add an effect only within intended component and static fallback.",
+    "Use scoped triggers and refresh after real layout changes.",
+    "Clean up on unmount and verify history, keyboard and touch."
+  ],
+  "examples": [],
+  "animation": {
+    "trigger": "Scroll position or existing route event",
+    "initial": "Ordinary document flow",
+    "intermediate": "Optional local transform mapped to progress",
+    "final": "Full content visible with stable geometry",
+    "duration": "Defined by actual scroll range",
+    "delay": "0; no artificial waiting",
+    "easing": "Linear progress",
+    "stagger": "None unless meaningfully sequenced",
+    "exit": "Reverse with scroll and clean on exit",
+    "interruption": "Latest scroll/route state; cancel stale triggers",
+    "repeated": "Latest real input wins; never queue obsolete user actions.",
+    "touch": "Native touch scroll",
+    "mobile": "Disable optional heavy pinning",
+    "reduced_motion": "No nonessential scroll motion",
+    "cost": "Medium; measure layout and event work",
+    "alternatives": [
+      "Static layout",
+      "Native scroll timeline",
+      "Existing CSS transition"
+    ]
+  },
+  "prompt_template": null,
+  "performance": [
+    "One scroll engine, bounded triggers and minimal pinning."
+  ],
+  "accessibility": [
+    "No scroll traps; prefer native motion-free navigation."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "scroll-story-gsap",
+    "scroll-story-native",
+    "motion-compatibility"
+  ]
+}

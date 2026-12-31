@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "product-ad-workflow",
+  "title": "Professional product advertisement workflow",
+  "category": "video",
+  "subcategory": "commercial",
+  "description": "Create a concise original commercial with hook, reveal, demonstration and payoff.",
+  "explanation": "Define one viewer problem, one proof point, and one call to action. Build a shot list with duration, framing, camera movement, lighting, continuity and sound. Maintain approved product geometry and legibility; use editable logo and text overlays rather than relying on generated frames. Validate all product claims and rights before publishing.",
+  "tags": [
+    "video",
+    "product advertisement",
+    "commercial",
+    "storyboard",
+    "hook"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "retail",
+    "consumer products",
+    "services"
+  ],
+  "technologies": [
+    "Shot list",
+    "Editing",
+    "Video generation"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Product advertisement",
+    "Social campaign"
+  ],
+  "avoid_when": [
+    "Unverified claims",
+    "Identity without consent"
+  ],
+  "steps": [
+    "Confirm audience, duration, aspect ratio and verified product facts.",
+    "Write hook, reveal, demonstration and payoff beats.",
+    "Create timecoded shot list with continuity anchors.",
+    "Render rough cut, grade, mix and check final export."
+  ],
+  "examples": [
+    {
+      "id": "product-shotlist",
+      "path": "examples/video/shot-list.json",
+      "language": "json",
+      "license": "MIT",
+      "description": "Original 15-second product advertisement storyboard"
+    }
+  ],
+  "animation": null,
+  "prompt_template": "Plan a [duration] second [aspect ratio] product advertisement for [approved product]. Produce timed hook, reveal, demonstration and payoff shots with scene-specific framing, movement, lighting, continuity, rights and export checks.",
+  "performance": [
+    "Keep short scenes and reuse approved reference assets."
+  ],
+  "accessibility": [
+    "Captions and readable safe margins; avoid flashing."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "shot-list",
+    "cinematic-lighting",
+    "continuity",
+    "video-prompting",
+    "export-qa"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "token-spacing-density",
+  "title": "Scale layout density using observed spacing and type roles",
+  "category": "web-design",
+  "subcategory": "composition",
+  "description": "Improve hierarchy with spacing, scale and component density derived from the project's own design tokens.",
+  "explanation": "Choose visual rhythm by role, not arbitrary pixel values. Retain existing gutters/radii and use consistent multiples where appropriate. Reduce decorative borders or shell clutter only when information remains clear. Dense administrative tasks and spacious marketing layouts require different density.",
+  "tags": [
+    "spacing",
+    "density",
+    "typography",
+    "layout",
+    "tokens"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "Tailwind CSS"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Dashboards",
+    "Content pages",
+    "Service sites"
+  ],
+  "avoid_when": [
+    "Fixed print outputs",
+    "Inappropriate marketing density for admin tables"
+  ],
+  "steps": [
+    "Identify existing spacing, type and layout widths.",
+    "Prioritize information hierarchy before effects.",
+    "Derive local spacing/padding from existing tokens; preserve responsive ordering.",
+    "Test long content and accessible zoom."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use native layout properties.",
+    "Avoid forced fixed heights and layout polling."
+  ],
+  "accessibility": [
+    "Use readable line lengths and adequate touch targets."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "design-adaptation-contract",
+    "editorial-grid",
+    "responsive-grid"
+  ]
+}

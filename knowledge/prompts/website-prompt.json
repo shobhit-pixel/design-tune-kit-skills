@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "website-prompt",
+  "title": "Website generation prompt with acceptance checks",
+  "category": "prompts",
+  "subcategory": "website",
+  "description": "Give a coding agent an original structured brief that results in working functionality, not just an attractive screenshot.",
+  "explanation": "Specify audience, existing architecture, data, critical flows, content and constraints. Define visual roles and effect behavior after selecting creative direction. Require responsive preview, real functional tests and honest final delivery; copy neither a proprietary site nor private code.",
+  "tags": [
+    "prompt",
+    "website",
+    "react",
+    "design",
+    "qa"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "React",
+    "HTML",
+    "CSS"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "New website",
+    "Existing project refinement"
+  ],
+  "avoid_when": [
+    "Requests to reproduce licensed assets without rights"
+  ],
+  "steps": [
+    "Fill brief and inspect current repo.",
+    "Describe original layout, content and functional scope.",
+    "Add motion/mobile/accessibility requirements, fallback and performance budget.",
+    "Run actual build/tests and disclose any gaps."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": "Build [project] for [audience] to accomplish [goal]. Preserve [existing stack] and [brand rules]. Implement [critical journeys], data/error states, responsive hierarchy and original visual system. Motion: [purpose, trigger, timing, fallback]. Test [build, viewports, keyboard, functional pathways]. Report verified outputs, sources, licenses and limitations.",
+  "performance": [
+    "Avoid unnecessary packages; measure effects."
+  ],
+  "accessibility": [
+    "Include keyboard, focus, contrast and reduced-motion tests."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "brief-to-direction",
+    "hospital-service-hero",
+    "dashboard-state",
+    "web-performance"
+  ]
+}

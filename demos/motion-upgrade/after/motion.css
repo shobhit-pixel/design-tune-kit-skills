@@ -1,0 +1,7 @@
+/* Added motion only. Uses the page's own duration, easing and color tokens. */
+button{transition:transform var(--motion-duration) var(--ease),background-color var(--motion-duration) var(--ease)}
+button:hover{transform:translateY(-2px)}button:active{transform:scale(.97)}
+.reveal{opacity:0;transform:translateY(28px)}
+.reveal.is-in{opacity:1;transform:none;transition:opacity 420ms var(--ease),transform 420ms var(--ease)}
+.progress{position:fixed;inset:0 0 auto;height:4px;background:var(--kelp);transform-origin:left;transform:scaleX(0)}
+@media(prefers-reduced-motion:reduce){button,.reveal{transition:none!important;transform:none!important;opacity:1!important}.progress{display:none}}

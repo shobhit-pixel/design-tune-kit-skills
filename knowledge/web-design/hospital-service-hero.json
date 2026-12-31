@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "id": "hospital-service-hero",
+  "title": "Trust-first hospital landing page",
+  "category": "web-design",
+  "subcategory": "service website",
+  "description": "Design a premium service homepage that prioritizes verified information, navigation and patient action.",
+  "explanation": "Start with a clear, calm value proposition and two actionable paths. Use an authentic approved photo or a static placeholder with reserved dimensions, visible service discovery and contact options. Avoid invented reviews, medical claims, certifications or emergency hours. Provide accessible contact and appointment journeys without decorative motion obstructing care.",
+  "tags": [
+    "hospital",
+    "healthcare",
+    "hero",
+    "service",
+    "navigation"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "healthcare",
+    "services"
+  ],
+  "technologies": [
+    "HTML",
+    "CSS",
+    "React"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Hospital website",
+    "Clinic",
+    "Care service"
+  ],
+  "avoid_when": [
+    "Unsupported medical claims",
+    "Animation-first emergency experience"
+  ],
+  "steps": [
+    "Map appointment, service search and contact flows.",
+    "Place key actions near the main claim; verify all facts with owner.",
+    "Build a responsive two-column hero and service section.",
+    "Test mobile and keyboard journeys before polish."
+  ],
+  "examples": [
+    {
+      "id": "responsive-hero",
+      "path": "examples/web/responsive-hero.html",
+      "language": "html",
+      "license": "MIT",
+      "description": "Self-contained semantic responsive service hero"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Reserve image aspect ratio, optimize hero assets.",
+    "Avoid autoplay above the fold."
+  ],
+  "accessibility": [
+    "Use descriptive links and high contrast.",
+    "Make phone/contact links reachable without animation."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "responsive-grid",
+    "semantic-form",
+    "design-tokens",
+    "web-performance"
+  ]
+}

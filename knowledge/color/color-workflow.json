@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "color-workflow",
+  "title": "Color-managed grading workflow",
+  "category": "color",
+  "subcategory": "color grading",
+  "description": "Normalize footage, match exposure and white balance, then establish a deliberate creative grade.",
+  "explanation": "Determine camera input color space and intended delivery. Transform consistently into a chosen working space using verified camera and software settings. Correct exposure and white balance, match shots, then apply look while protecting skin and brand colors. Avoid stacking random LUTs or treating ACES as a visual effect. Confirm actual display/export color tags.",
+  "tags": [
+    "color grading",
+    "aces",
+    "palette",
+    "white balance",
+    "post production"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "DaVinci Resolve",
+    "ACES",
+    "Color management"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Film",
+    "Product advertisement",
+    "Hybrid web video"
+  ],
+  "avoid_when": [
+    "Unknown input space without verification"
+  ],
+  "steps": [
+    "Inventory input footage and delivery space.",
+    "Set transform pipeline; use scopes to balance exposure.",
+    "Match shots; apply restrained creative adjustments.",
+    "Check reference monitor, tags and representative frames."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use proxy and review exports to manage render cost."
+  ],
+  "accessibility": [
+    "Ensure caption contrast and protect recognition of important visuals."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "cinematic-lighting",
+    "editing-pace",
+    "design-tokens",
+    "export-qa"
+  ]
+}

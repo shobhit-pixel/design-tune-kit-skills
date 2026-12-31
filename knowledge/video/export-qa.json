@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "export-qa",
+  "title": "Media export verification and delivery",
+  "category": "video",
+  "subcategory": "render and encoding",
+  "description": "Verify actual media metadata, playback, captions and target format rather than claiming a render from a plan.",
+  "explanation": "Use ffprobe on a local authorized file to confirm duration, dimensions, codecs, frame rate and stream presence. Inspect representative frames and playback for artifacts; verify captions, color tags and audio intelligibility. Keep editable master and delivery encode separate; choose exact encoding settings from the agreed platform.",
+  "tags": [
+    "export",
+    "ffprobe",
+    "ffmpeg",
+    "quality",
+    "encoding",
+    "video"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "FFmpeg",
+    "ffprobe"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Final delivery",
+    "Social masters",
+    "Web embed"
+  ],
+  "avoid_when": [
+    "Untrusted remote media input"
+  ],
+  "steps": [
+    "Confirm delivery dimensions, duration, frame rate and audio expectations.",
+    "Run ffprobe on an authorized local file.",
+    "Compare actual metadata with specification and review playback.",
+    "Deliver verified files and document any missing export."
+  ],
+  "examples": [
+    {
+      "id": "export-probe",
+      "path": "examples/video/probe_export.py",
+      "language": "python",
+      "license": "MIT",
+      "description": "Local ffprobe metadata inspection"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use appropriate web encode and poster; preserve master."
+  ],
+  "accessibility": [
+    "Check caption timing, safe margins and playback controls."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "product-ad-workflow",
+    "editing-pace",
+    "color-workflow",
+    "web-video-system"
+  ]
+}

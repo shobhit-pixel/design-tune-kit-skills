@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "id": "shader-background",
+  "title": "Subtle procedural shader backgrounds",
+  "category": "webgl",
+  "subcategory": "graphics",
+  "description": "Use low-complexity shader fields to create original atmosphere without drawing attention away from content.",
+  "explanation": "Build an original fragment function using UV coordinates, restrained gradients and time as a bounded input. Keep animation at modest speed and never encode text into the shader. Test color and precision across mobile GPUs; allow a static background and avoid expensive multi-sample loops.",
+  "tags": [
+    "shader",
+    "webgl",
+    "gradient",
+    "background",
+    "3d"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "GLSL",
+    "WebGL"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Decorative brand texture",
+    "Cinematic hero"
+  ],
+  "avoid_when": [
+    "Text contrast depends on shader",
+    "Low-power only target"
+  ],
+  "steps": [
+    "Define static palette and contrast first.",
+    "Prototype a simple normalized field before adding time.",
+    "Render only visible regions at capped resolution.",
+    "Use static fallback for failure or reduced motion."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Limit fragment loops and texture reads; cap DPR."
+  ],
+  "accessibility": [
+    "Provide content separately; avoid flashing and preserve contrast."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "webgl-lifecycle",
+    "reduced-motion",
+    "design-tokens"
+  ]
+}

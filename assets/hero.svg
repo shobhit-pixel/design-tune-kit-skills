@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+<title id="t">DesignTuneKit</title><desc id="d">Three sliders settle into place to tune a project interface without replacing it.</desc>
+<style>
+.k{animation:slide 6s cubic-bezier(.3,.7,.2,1) infinite alternate}.b{animation-delay:.4s}.c{animation-delay:.8s}
+.card{animation:tune 6s ease-in-out infinite alternate}
+@keyframes slide{0%,20%{transform:translateX(0)}70%,100%{transform:translateX(var(--to))}}
+@keyframes tune{0%,30%{opacity:0}65%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.k{animation:none;transform:translateX(var(--to))}.card{animation:none;opacity:1}}
+text{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+</style>
+<rect width="960" height="300" rx="20" fill="#14213d"/>
+<text x="48" y="92" font-size="46" font-weight="800" fill="#f4f6fb" letter-spacing="-1.5">DesignTuneKit</text>
+<text x="48" y="130" font-size="19" fill="#b8c4de">Tune the design you have.</text>
+<text x="48" y="156" font-size="19" fill="#b8c4de">Build the one you don't.</text>
+<g stroke="#3b4a6e" stroke-width="6" stroke-linecap="round"><path d="M50 200h260M50 228h260M50 256h260"/></g>
+<circle class="k" style="--to:180px" cx="80" cy="200" r="10" fill="#ffb23f"/>
+<circle class="k b" style="--to:90px" cx="110" cy="228" r="10" fill="#7aa2ff"/>
+<circle class="k c" style="--to:140px" cx="95" cy="256" r="10" fill="#f4f6fb"/>
+<g transform="translate(560 40)">
+<rect width="352" height="220" rx="6" fill="#e9ecf3"/><rect x="20" y="22" width="120" height="14" fill="#8a93a8"/>
+<g fill="#cdd3e0"><rect x="20" y="56" width="312" height="30"/><rect x="20" y="94" width="312" height="30"/><rect x="20" y="132" width="312" height="30"/></g><rect x="20" y="176" width="90" height="26" fill="#8a93a8"/>
+<g class="card"><rect width="352" height="220" rx="16" fill="#ffffff"/><rect x="24" y="24" width="160" height="18" rx="4" fill="#14213d"/>
+<g fill="#eef1fb" stroke="#d5dcf0"><rect x="24" y="60" width="304" height="34" rx="10"/><rect x="24" y="102" width="304" height="34" rx="10"/><rect x="24" y="144" width="304" height="34" rx="10"/></g>
+<g fill="#3552d1"><circle cx="44" cy="77" r="6"/><circle cx="44" cy="119" r="6"/><circle cx="44" cy="161" r="6"/><rect x="24" y="186" width="104" height="24" rx="12"/></g></g>
+</g>
+</svg>

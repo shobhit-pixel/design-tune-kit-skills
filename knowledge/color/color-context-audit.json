@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "id": "color-context-audit",
+  "title": "Color-context and typography audit for existing UI",
+  "category": "color",
+  "subcategory": "design system",
+  "description": "Tune current color and typography for actual rendered context, not standalone swatches.",
+  "explanation": "Determine actual theme and computed colors. Evaluate existing text, icons, controls and focus against real surfaces. Preserve type family and use the existing scale whenever legible; if changing fonts, inspect language coverage, loading and rights. Adjust hierarchy through weight, measure and contrast before replacing visual identity.",
+  "tags": [
+    "color",
+    "typography",
+    "contrast",
+    "brand",
+    "accessibility"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "OKLCH",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Existing landing pages",
+    "Dashboard polish"
+  ],
+  "avoid_when": [
+    "Unapproved typography or brand replacement"
+  ],
+  "steps": [
+    "Check resolved token roles in light/dark contexts.",
+    "Measure real contrast of text and UI states.",
+    "Tune scale/weight/spacing and role consistency.",
+    "Verify font loading, language glyphs and actual viewports."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use existing fonts and subsets where possible."
+  ],
+  "accessibility": [
+    "Check keyboard focus and actual contrast, not just a palette."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "theme-variant-audit",
+    "design-tokens",
+    "design-adaptation-contract"
+  ]
+}

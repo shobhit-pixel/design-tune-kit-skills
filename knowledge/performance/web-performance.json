@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "web-performance",
+  "title": "Performance budget and Core Web Vitals",
+  "category": "performance",
+  "subcategory": "quality assurance",
+  "description": "Measure loading, input responsiveness, and layout stability before and after adding heavy creative effects.",
+  "explanation": "Treat LCP, INP and CLS as separate signals. As initial targets, use common good thresholds: LCP at most 2.5 s, INP at most 200 ms, CLS at most 0.1; distinguish real field data from a synthetic trace. Reserve media dimensions, avoid main-thread animation work, split optional 3D assets, and keep navigation functional under slow networks.",
+  "tags": [
+    "performance",
+    "lcp",
+    "inp",
+    "cls",
+    "lazy loading",
+    "seo"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Browser",
+    "CSS",
+    "React"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Public website",
+    "Animated experience",
+    "Complex app"
+  ],
+  "avoid_when": [
+    "Claims of guaranteed scores without measurement"
+  ],
+  "steps": [
+    "Define device, network and route measurement conditions.",
+    "Measure baseline and identify the LCP element and long tasks.",
+    "Optimize critical images, fonts and scripts.",
+    "Compare before and after, then test real user journeys."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use transform/opacity where practical; lazy-load noncritical scenes.",
+    "Suspend offscreen rendering."
+  ],
+  "accessibility": [
+    "Test with reduced motion and slow networking.",
+    "Avoid skeleton layouts that shift focus or content."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "responsive-grid",
+    "webgl-lifecycle",
+    "scroll-story-native"
+  ]
+}
