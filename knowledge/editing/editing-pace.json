@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "editing-pace",
+  "title": "Editing rhythm and continuity cuts",
+  "category": "editing",
+  "subcategory": "post production",
+  "description": "Cut by motivated change, movement and story beats rather than arbitrary transition presets.",
+  "explanation": "Assemble story order first. Cut on action or when a beat delivers its information. Keep match direction and sound continuity when appropriate. Use J/L cuts for appropriate dialogue, avoid unnecessary transition bundles, and reserve a readable payoff hold.",
+  "tags": [
+    "editing",
+    "pacing",
+    "cut",
+    "transitions",
+    "rough cut"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "NLE",
+    "Editing"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Commercial",
+    "Documentary",
+    "Social video"
+  ],
+  "avoid_when": [
+    "Jump cuts that obscure essential information"
+  ],
+  "steps": [
+    "Build rough cut from shot list.",
+    "Trim static setup time while retaining readable context.",
+    "Review cuts on motion and audio transitions.",
+    "Lock picture, then grade, mix and caption."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use proxy media for complex editing."
+  ],
+  "accessibility": [
+    "Allow sufficient reading time and caption duration."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "shot-list",
+    "color-workflow",
+    "sound-mix",
+    "export-qa"
+  ]
+}

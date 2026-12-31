@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.env
+.env.*
+*.egg-info/
+dist/
+build/
+node_modules/
+site/_out/
+docs/retrofit-demo-results/
+.DS_Store

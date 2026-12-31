@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "cinematic-lighting",
+  "title": "Cinematic lighting and camera intent",
+  "category": "cinematography",
+  "subcategory": "composition",
+  "description": "Plan light direction, framing and motivated camera movement for a coherent shot.",
+  "explanation": "Establish subject, environment and emotional intent. Choose the key direction and relative fill based on texture, skin and product material. Keep consistent screen direction and focal length intent across a sequence; camera moves should reveal new information or shift emphasis, not distract.",
+  "tags": [
+    "cinematography",
+    "lighting",
+    "lens",
+    "composition",
+    "camera"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Camera",
+    "Lighting",
+    "Video generation"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Product reveal",
+    "Interview",
+    "Commercial"
+  ],
+  "avoid_when": [
+    "Mixed uncontrolled light without normalization"
+  ],
+  "steps": [
+    "Choose shot size and perspective based on desired subject relationship.",
+    "Set key, fill and separation intent; preserve skin and brand color.",
+    "Motivate camera movement with action or reveal.",
+    "Match adjacent shots for screen direction and continuity."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use test frames and low-cost light previs."
+  ],
+  "accessibility": [
+    "Avoid aggressive flashing; provide nonvisual context for important detail."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "shot-list",
+    "continuity",
+    "color-workflow"
+  ]
+}

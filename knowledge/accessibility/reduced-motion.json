@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "reduced-motion",
+  "title": "Reduced motion without lost functionality",
+  "category": "accessibility",
+  "subcategory": "motion",
+  "description": "Respect operating-system preferences and provide equivalent static content, controls and state feedback.",
+  "explanation": "Reduced motion is not a global instruction to hide content. Disable large parallax, automatic movement and shake; retain instantaneous state clarity. Provide pause for ongoing media and avoid flashing. Include preference handling in CSS and JS where applicable.",
+  "tags": [
+    "reduced motion",
+    "accessibility",
+    "parallax",
+    "motion",
+    "a11y"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "JavaScript",
+    "Motion"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "All motion projects",
+    "Hero videos",
+    "Interactive effects"
+  ],
+  "avoid_when": [
+    "Disabling essential controls"
+  ],
+  "steps": [
+    "List all nonessential movement.",
+    "Add prefers-reduced-motion CSS guards and appropriate JS hooks.",
+    "Provide static composition and visibility when animation is disabled.",
+    "Check preference toggling and mobile interaction."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Skip expensive loops and offscreen animation."
+  ],
+  "accessibility": [
+    "Retain semantic state and focus.",
+    "Make autoplay optional and avoid sudden large motion."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "button-feedback",
+    "scroll-story-native",
+    "webgl-lifecycle",
+    "motion-spring"
+  ]
+}

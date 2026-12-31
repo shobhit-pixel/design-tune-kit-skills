@@ -1,0 +1,2 @@
+# Keep checked-in and generated text stable across Windows, macOS and Linux.
+* text=auto eol=lf

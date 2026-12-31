@@ -1,0 +1,393 @@
+{
+  "$defs": {
+    "Example": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9-]+$",
+          "title": "Id",
+          "type": "string"
+        },
+        "path": {
+          "pattern": "^examples/[a-z0-9_./-]+$",
+          "title": "Path",
+          "type": "string"
+        },
+        "language": {
+          "title": "Language",
+          "type": "string"
+        },
+        "license": {
+          "const": "MIT",
+          "default": "MIT",
+          "title": "License",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "language",
+        "description"
+      ],
+      "title": "Example",
+      "type": "object"
+    },
+    "MotionSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "trigger": {
+          "title": "Trigger",
+          "type": "string"
+        },
+        "initial": {
+          "title": "Initial",
+          "type": "string"
+        },
+        "intermediate": {
+          "title": "Intermediate",
+          "type": "string"
+        },
+        "final": {
+          "title": "Final",
+          "type": "string"
+        },
+        "duration": {
+          "title": "Duration",
+          "type": "string"
+        },
+        "delay": {
+          "title": "Delay",
+          "type": "string"
+        },
+        "easing": {
+          "title": "Easing",
+          "type": "string"
+        },
+        "stagger": {
+          "title": "Stagger",
+          "type": "string"
+        },
+        "exit": {
+          "title": "Exit",
+          "type": "string"
+        },
+        "interruption": {
+          "title": "Interruption",
+          "type": "string"
+        },
+        "repeated": {
+          "title": "Repeated",
+          "type": "string"
+        },
+        "touch": {
+          "title": "Touch",
+          "type": "string"
+        },
+        "mobile": {
+          "title": "Mobile",
+          "type": "string"
+        },
+        "reduced_motion": {
+          "title": "Reduced Motion",
+          "type": "string"
+        },
+        "cost": {
+          "title": "Cost",
+          "type": "string"
+        },
+        "alternatives": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Alternatives",
+          "type": "array"
+        }
+      },
+      "required": [
+        "trigger",
+        "initial",
+        "intermediate",
+        "final",
+        "duration",
+        "delay",
+        "easing",
+        "stagger",
+        "exit",
+        "interruption",
+        "repeated",
+        "touch",
+        "mobile",
+        "reduced_motion",
+        "cost",
+        "alternatives"
+      ],
+      "title": "MotionSpec",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "id": {
+      "maxLength": 80,
+      "pattern": "^[a-z0-9-]+$",
+      "title": "Id",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 160,
+      "minLength": 5,
+      "title": "Title",
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "web-design",
+        "ui-ux",
+        "frontend",
+        "components",
+        "animation",
+        "motion",
+        "gsap",
+        "threejs",
+        "webgl",
+        "video",
+        "cinematography",
+        "editing",
+        "color",
+        "sound",
+        "accessibility",
+        "performance",
+        "prompts",
+        "creative-direction"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "subcategory": {
+      "title": "Subcategory",
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 350,
+      "minLength": 20,
+      "title": "Description",
+      "type": "string"
+    },
+    "explanation": {
+      "maxLength": 3000,
+      "minLength": 40,
+      "title": "Explanation",
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 24,
+      "minItems": 2,
+      "title": "Tags",
+      "type": "array"
+    },
+    "difficulty": {
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "title": "Difficulty",
+      "type": "string"
+    },
+    "industries": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Industries",
+      "type": "array"
+    },
+    "technologies": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Technologies",
+      "type": "array"
+    },
+    "dependencies": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Dependencies",
+      "type": "array"
+    },
+    "use_cases": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "title": "Use Cases",
+      "type": "array"
+    },
+    "avoid_when": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8,
+      "minItems": 1,
+      "title": "Avoid When",
+      "type": "array"
+    },
+    "steps": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12,
+      "minItems": 2,
+      "title": "Steps",
+      "type": "array"
+    },
+    "examples": {
+      "items": {
+        "$ref": "#/$defs/Example"
+      },
+      "maxItems": 4,
+      "title": "Examples",
+      "type": "array"
+    },
+    "animation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MotionSpec"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "prompt_template": {
+      "anyOf": [
+        {
+          "maxLength": 2400,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Prompt Template"
+    },
+    "performance": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "minItems": 1,
+      "title": "Performance",
+      "type": "array"
+    },
+    "accessibility": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "minItems": 1,
+      "title": "Accessibility",
+      "type": "array"
+    },
+    "browser_support": {
+      "title": "Browser Support",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 16,
+      "title": "Sources",
+      "type": "array"
+    },
+    "author": {
+      "default": "Creative Intelligence project (original contribution)",
+      "title": "Author",
+      "type": "string"
+    },
+    "license": {
+      "const": "MIT",
+      "default": "MIT",
+      "title": "License",
+      "type": "string"
+    },
+    "reuse_restrictions": {
+      "default": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+      "title": "Reuse Restrictions",
+      "type": "string"
+    },
+    "research_date": {
+      "format": "date",
+      "title": "Research Date",
+      "type": "string"
+    },
+    "last_verified": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Last Verified"
+    },
+    "verification": {
+      "default": "original_guidance",
+      "enum": [
+        "original_guidance",
+        "documentation_referenced",
+        "tested_example"
+      ],
+      "title": "Verification",
+      "type": "string"
+    },
+    "related": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12,
+      "title": "Related",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "category",
+    "subcategory",
+    "description",
+    "explanation",
+    "tags",
+    "difficulty",
+    "use_cases",
+    "avoid_when",
+    "steps",
+    "performance",
+    "accessibility",
+    "browser_support",
+    "research_date"
+  ],
+  "title": "Entry",
+  "type": "object"
+}

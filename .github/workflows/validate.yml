@@ -1,0 +1,55 @@
+name: Validate
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ['3.12']
+        include:
+          - os: ubuntu-latest
+            python: '3.11'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements.txt build
+      - run: python scripts/sync_skill_references.py --check
+      - run: python -m unittest discover -s tests -v
+      - run: python -m build --outdir ../packages
+      - run: python scripts/wheel_smoke.py ../packages
+      - run: python site/build.py
+      - run: npx --yes skills@1 add . --list
+        env:
+          DISABLE_TELEMETRY: '1'
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m playwright install --with-deps chromium
+      - shell: bash
+        run: |
+          set -euo pipefail
+          for app in react-app vue-app svelte-app; do
+            npm ci --prefix demos/$app
+            npm run build --prefix demos/$app
+          done
+      - run: python scripts/browser_qa.py
+      - run: python scripts/demo_qa.py
+      - run: python site/build.py
+      - run: python scripts/site_qa.py

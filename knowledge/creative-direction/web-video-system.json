@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "web-video-system",
+  "title": "Shared web and video creative system",
+  "category": "creative-direction",
+  "subcategory": "combined production",
+  "description": "Coordinate web visuals and standalone video through shared assets, identity, timing and delivery requirements.",
+  "explanation": "Use the same approved typography, logo and brand colors while respecting medium-specific transforms. Build a web poster and optimized encode with an independent standalone master, optional caption track and explicit playback controls. Keep website useful with failed or slow media and make cue-based interactions follow real playback.",
+  "tags": [
+    "website and video",
+    "brand",
+    "combined",
+    "media",
+    "creative project"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "HTML",
+    "Video editing",
+    "CSS"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Campaign website and ad",
+    "Interactive portfolio"
+  ],
+  "avoid_when": [
+    "Web page that depends on autoplay",
+    "Unlicensed media"
+  ],
+  "steps": [
+    "Agree shared story, palette, typography and rights.",
+    "Define web poster, web encode, standalone aspect versions and captions.",
+    "Build site without requiring playback, then optionally add sync.",
+    "Test media pause/seek/replay, slow loading and standalone exports."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Lazy-load noncritical video; reserve dimensions and use poster."
+  ],
+  "accessibility": [
+    "Audio user-controlled; captions and reduced motion."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "design-tokens",
+    "product-ad-workflow",
+    "media-cue-sync",
+    "export-qa"
+  ]
+}

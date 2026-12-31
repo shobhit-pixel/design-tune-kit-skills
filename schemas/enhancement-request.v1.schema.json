@@ -1,0 +1,61 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "goal": {
+      "maxLength": 800,
+      "minLength": 3,
+      "title": "Goal",
+      "type": "string"
+    },
+    "target_paths": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 16,
+      "title": "Target Paths",
+      "type": "array"
+    },
+    "mode": {
+      "default": "polish",
+      "enum": [
+        "polish",
+        "redesign",
+        "motion-only",
+        "accessibility",
+        "performance"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "intensity": {
+      "default": "balanced",
+      "enum": [
+        "subtle",
+        "balanced",
+        "expressive"
+      ],
+      "title": "Intensity",
+      "type": "string"
+    },
+    "allow_brand_changes": {
+      "default": false,
+      "title": "Allow Brand Changes",
+      "type": "boolean"
+    },
+    "allow_new_dependencies": {
+      "default": false,
+      "title": "Allow New Dependencies",
+      "type": "boolean"
+    },
+    "preserve_functionality": {
+      "default": true,
+      "title": "Preserve Functionality",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "goal"
+  ],
+  "title": "EnhancementRequest",
+  "type": "object"
+}

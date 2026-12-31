@@ -1,0 +1,55 @@
+{
+  "$defs": {
+    "SnapshotFile": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 220,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "content": {
+          "maxLength": 32000,
+          "title": "Content",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "content"
+      ],
+      "title": "SnapshotFile",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "files": {
+      "items": {
+        "$ref": "#/$defs/SnapshotFile"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "title": "Files",
+      "type": "array"
+    },
+    "label": {
+      "default": "Existing project",
+      "maxLength": 80,
+      "minLength": 1,
+      "title": "Label",
+      "type": "string"
+    },
+    "scan_truncated": {
+      "default": false,
+      "title": "Scan Truncated",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "files"
+  ],
+  "title": "ProjectSnapshot",
+  "type": "object"
+}

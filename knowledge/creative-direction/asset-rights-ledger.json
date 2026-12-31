@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "asset-rights-ledger",
+  "title": "Per-asset rights and provenance ledger",
+  "category": "creative-direction",
+  "subcategory": "licensing workflow",
+  "description": "Record each actual asset's origin, allowed use and attribution before adding it to an existing creative project.",
+  "explanation": "Store an independent ledger with creator, exact source URL, downloaded artifact identity, license version/date, permitted distribution, required attribution and any releases/rights limitations. A public gallery, example, free preview or stock homepage does not clear all materials. Use approved user assets or original alternatives if uncertain.",
+  "tags": [
+    "license",
+    "attribution",
+    "assets",
+    "provenance",
+    "rights"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "JSON",
+    "Markdown"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Web assets",
+    "3D models",
+    "Video campaigns"
+  ],
+  "avoid_when": [
+    "Unverified copyright permissions"
+  ],
+  "steps": [
+    "List actual files to use rather than provider names.",
+    "Verify exact item terms and relevant rights.",
+    "Document attribution and publication constraints.",
+    "Replace uncertain assets with original or approved assets.",
+    "Review before packaging, sharing or publishing."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Optimize only approved media; use appropriate delivery format."
+  ],
+  "accessibility": [
+    "Provide image alt text/captions and licenses for relevant assets."
+  ],
+  "browser_support": "Inspect the installed dependency and actual target browsers; use a static/native fallback where appropriate.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "brief-to-direction",
+    "web-video-system",
+    "continuity",
+    "sound-mix"
+  ]
+}

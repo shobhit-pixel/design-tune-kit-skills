@@ -1,0 +1,207 @@
+{
+  "$defs": {
+    "PlanStep": {
+      "additionalProperties": false,
+      "properties": {
+        "phase": {
+          "title": "Phase",
+          "type": "string"
+        },
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "candidate_paths": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 12,
+          "title": "Candidate Paths",
+          "type": "array"
+        },
+        "acceptance_checks": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 8,
+          "minItems": 1,
+          "title": "Acceptance Checks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "phase",
+        "action",
+        "candidate_paths",
+        "acceptance_checks"
+      ],
+      "title": "PlanStep",
+      "type": "object"
+    },
+    "TokenSample": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "color",
+            "typography",
+            "spacing",
+            "radius",
+            "shadow",
+            "motion",
+            "layout"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 80,
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 100,
+          "title": "Value",
+          "type": "string"
+        },
+        "paths": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Paths",
+          "type": "array"
+        },
+        "occurrences": {
+          "minimum": 1,
+          "title": "Occurrences",
+          "type": "integer"
+        },
+        "source": {
+          "enum": [
+            "declared-token",
+            "style-declaration",
+            "literal-color",
+            "utility-class",
+            "json-token"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "theme": {
+          "default": "unknown",
+          "enum": [
+            "base",
+            "dark",
+            "unknown"
+          ],
+          "title": "Theme",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "name",
+        "value",
+        "paths",
+        "occurrences",
+        "source"
+      ],
+      "title": "TokenSample",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "goal": {
+      "title": "Goal",
+      "type": "string"
+    },
+    "baseline_fingerprint": {
+      "title": "Baseline Fingerprint",
+      "type": "string"
+    },
+    "scope": {
+      "title": "Scope",
+      "type": "string"
+    },
+    "candidate_paths": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Candidate Paths",
+      "type": "array"
+    },
+    "design_strategy": {
+      "title": "Design Strategy",
+      "type": "string"
+    },
+    "adopt_tokens": {
+      "items": {
+        "$ref": "#/$defs/TokenSample"
+      },
+      "title": "Adopt Tokens",
+      "type": "array"
+    },
+    "motion_strategy": {
+      "title": "Motion Strategy",
+      "type": "string"
+    },
+    "preserve": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Preserve",
+      "type": "array"
+    },
+    "proposed_knowledge": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Proposed Knowledge",
+      "type": "array"
+    },
+    "risk_flags": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Risk Flags",
+      "type": "array"
+    },
+    "steps": {
+      "items": {
+        "$ref": "#/$defs/PlanStep"
+      },
+      "title": "Steps",
+      "type": "array"
+    },
+    "verification_checklist": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Verification Checklist",
+      "type": "array"
+    },
+    "next_action": {
+      "title": "Next Action",
+      "type": "string"
+    }
+  },
+  "required": [
+    "goal",
+    "baseline_fingerprint",
+    "scope",
+    "candidate_paths",
+    "design_strategy",
+    "adopt_tokens",
+    "motion_strategy",
+    "preserve",
+    "proposed_knowledge",
+    "risk_flags",
+    "steps",
+    "verification_checklist",
+    "next_action"
+  ],
+  "title": "EnhancementPlan",
+  "type": "object"
+}

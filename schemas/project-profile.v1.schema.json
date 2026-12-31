@@ -1,0 +1,247 @@
+{
+  "$defs": {
+    "TokenSample": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "color",
+            "typography",
+            "spacing",
+            "radius",
+            "shadow",
+            "motion",
+            "layout"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 80,
+          "title": "Name",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 100,
+          "title": "Value",
+          "type": "string"
+        },
+        "paths": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "title": "Paths",
+          "type": "array"
+        },
+        "occurrences": {
+          "minimum": 1,
+          "title": "Occurrences",
+          "type": "integer"
+        },
+        "source": {
+          "enum": [
+            "declared-token",
+            "style-declaration",
+            "literal-color",
+            "utility-class",
+            "json-token"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "theme": {
+          "default": "unknown",
+          "enum": [
+            "base",
+            "dark",
+            "unknown"
+          ],
+          "title": "Theme",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "name",
+        "value",
+        "paths",
+        "occurrences",
+        "source"
+      ],
+      "title": "TokenSample",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "label": {
+      "maxLength": 80,
+      "title": "Label",
+      "type": "string"
+    },
+    "fingerprint": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Fingerprint",
+      "type": "string"
+    },
+    "files_scanned": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 64,
+      "title": "Files Scanned",
+      "type": "array"
+    },
+    "frameworks": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12,
+      "title": "Frameworks",
+      "type": "array"
+    },
+    "styling": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Styling",
+      "type": "array"
+    },
+    "motion_libraries": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20,
+      "title": "Motion Libraries",
+      "type": "array"
+    },
+    "design_tokens": {
+      "items": {
+        "$ref": "#/$defs/TokenSample"
+      },
+      "maxItems": 80,
+      "title": "Design Tokens",
+      "type": "array"
+    },
+    "utility_classes": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 30,
+      "title": "Utility Classes",
+      "type": "array"
+    },
+    "breakpoints": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20,
+      "title": "Breakpoints",
+      "type": "array"
+    },
+    "component_candidates": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Component Candidates",
+      "type": "array"
+    },
+    "route_candidates": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 24,
+      "title": "Route Candidates",
+      "type": "array"
+    },
+    "signals": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20,
+      "title": "Signals",
+      "type": "array"
+    },
+    "dark_mode_detected": {
+      "title": "Dark Mode Detected",
+      "type": "boolean"
+    },
+    "reduced_motion_detected": {
+      "title": "Reduced Motion Detected",
+      "type": "boolean"
+    },
+    "confidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Confidence",
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12,
+      "title": "Limitations",
+      "type": "array"
+    },
+    "inspection_needed": {
+      "description": "What static analysis could not establish and the agent should inspect",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8,
+      "title": "Inspection Needed",
+      "type": "array"
+    },
+    "declared_tokens": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "theme|name to value digest for every declared token, used for drift comparison",
+      "maxProperties": 1000,
+      "title": "Declared Tokens",
+      "type": "object"
+    },
+    "verification_scripts": {
+      "description": "package.json script names for build, test, lint and type checks",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12,
+      "title": "Verification Scripts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "label",
+    "fingerprint",
+    "files_scanned",
+    "frameworks",
+    "styling",
+    "motion_libraries",
+    "design_tokens",
+    "utility_classes",
+    "breakpoints",
+    "component_candidates",
+    "route_candidates",
+    "signals",
+    "dark_mode_detected",
+    "reduced_motion_detected",
+    "confidence",
+    "limitations"
+  ],
+  "title": "ProjectProfile",
+  "type": "object"
+}

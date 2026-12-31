@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "id": "shot-list",
+  "title": "Timecoded storyboard and shot list",
+  "category": "cinematography",
+  "subcategory": "planning",
+  "description": "Translate a story into executable timed shots with continuity and editing intent.",
+  "explanation": "A shot list must define what the viewer should understand, not just camera vocabulary. Use contiguous start/end times, subject/action, framing, lighting, transition, sound, assets and continuity. Reserve clean space for captions and platform controls.",
+  "tags": [
+    "storyboard",
+    "shot list",
+    "camera",
+    "timecode",
+    "film"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "Storyboard",
+    "Video editing"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Commercial",
+    "Explainer",
+    "Short film"
+  ],
+  "avoid_when": [
+    "Unclear source material or rights"
+  ],
+  "steps": [
+    "Set runtime and story beats.",
+    "Allocate time by beat; assign one purpose per shot.",
+    "Record framing, lens intent, camera motion, lighting and match points.",
+    "Create an animatic and revise timing before high-cost rendering."
+  ],
+  "examples": [
+    {
+      "id": "product-shotlist",
+      "path": "examples/video/shot-list.json",
+      "language": "json",
+      "license": "MIT",
+      "description": "Original 15-second product advertisement storyboard"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Use low-resolution previs before final generation."
+  ],
+  "accessibility": [
+    "Plan captions and safe margins; no important words solely in visual motion."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "product-ad-workflow",
+    "continuity",
+    "cinematic-lighting",
+    "export-qa"
+  ]
+}

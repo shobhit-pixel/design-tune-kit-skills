@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "dashboard-state",
+  "title": "Complex React workspace and state model",
+  "category": "frontend",
+  "subcategory": "application architecture",
+  "description": "Build data-heavy React interfaces with clear route state, server data and predictable interaction states.",
+  "explanation": "Keep server data authoritative and make the URL represent shareable filters. Derive display values rather than duplicating them. Model loading/error/empty/success and optimistic mutation outcomes explicitly; reconcile writes with server response. Use stable identifiers and virtualize only if measured rendering cost warrants it.",
+  "tags": [
+    "react",
+    "dashboard",
+    "app",
+    "state",
+    "filters",
+    "admin"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "React",
+    "TypeScript"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "React web application",
+    "Admin dashboard",
+    "Data explorer"
+  ],
+  "avoid_when": [
+    "Static brochure with no dynamic data"
+  ],
+  "steps": [
+    "Map boundary between URL, remote data and local UI state.",
+    "Choose one owner for each state and calculate dependent values.",
+    "Implement loading, empty, error and retry paths.",
+    "Test concurrency, pagination, permission enforcement and back navigation."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Memoize only measured hot paths; paginate data.",
+    "Avoid unnecessary large client payloads."
+  ],
+  "accessibility": [
+    "Keyboard-accessible controls and native semantics.",
+    "Announce asynchronous changes where useful."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": "2026-12-30",
+  "verification": "original_guidance",
+  "related": [
+    "semantic-form",
+    "accessible-dialog",
+    "web-performance",
+    "design-tokens"
+  ]
+}

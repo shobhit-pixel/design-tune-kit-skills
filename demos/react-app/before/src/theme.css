@@ -1,0 +1,5 @@
+:root{--brand:#2f6b45;--surface:#f6f7f2;--panel:#ffffff;--text:#1e2a22;--muted:#536158;--border:#cbd5cc;--danger:#a32929;--space:14px;--radius:10px;--motion-duration:160ms}
+body{margin:0;font-family:system-ui,sans-serif}
+.app{min-height:100vh;background:var(--surface);color:var(--text);padding:var(--space)}
+.app.dark{--brand:#8fd3a6;--surface:#131a15;--panel:#1d2720;--text:#eaf2ec;--muted:#aebcb2;--border:#3a4a3f;--danger:#ff9c9c}
+li span{margin:0 12px}

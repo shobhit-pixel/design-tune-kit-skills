@@ -1,0 +1,10 @@
+{
+  "concept": "Original 15-second generic product film; replace placeholder object with approved assets",
+  "aspect_ratio": "9:16",
+  "shots": [
+    {"start":0,"end":3,"purpose":"Hook","subject":"Unbranded ceramic object","framing":"Tight macro on texture","movement":"Slow lateral slide","lighting":"Side-lit softbox","sound":"Original soft click, optional","continuity":"Same material and orientation"},
+    {"start":3,"end":7,"purpose":"Reveal","subject":"Object on a neutral plinth","framing":"Medium close-up","movement":"Controlled dolly out","lighting":"Same key and fill","sound":"Original restrained ambience","continuity":"Match lighting direction and silhouette"},
+    {"start":7,"end":12,"purpose":"Demonstrate","subject":"Approved hands interact with product","framing":"Close-up","movement":"Locked camera","lighting":"Soft overhead fill","sound":"User-provided or original foley","continuity":"Preserve product geometry"},
+    {"start":12,"end":15,"purpose":"Payoff","subject":"Product packshot with editable title overlay","framing":"Centered hero","movement":"Static hold","lighting":"Controlled specular edge","sound":"Fade original ambience","continuity":"Use verified product name and claim"}
+  ]
+}

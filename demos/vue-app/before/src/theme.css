@@ -1,0 +1,2 @@
+:root{--brand:#6b3fa0;--surface:#f8f5fc;--panel:#ffffff;--ink:#241a33;--muted:#5d5270;--line:#dbd0e8;--radius:12px;--space:14px;--motion:150ms}
+body{margin:0;background:var(--surface);color:var(--ink);font-family:system-ui,sans-serif}

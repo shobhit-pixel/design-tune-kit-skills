@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "motion-prompt",
+  "title": "Motion implementation brief for a coding agent",
+  "category": "prompts",
+  "subcategory": "motion",
+  "description": "Ask for precise, state-driven animation behavior, appropriate APIs and testable fallback rather than vague cinematic effects.",
+  "explanation": "Specify what changes, why, which user action or scroll drives it, state ownership, timing, interruption behavior, no-motion equivalent and performance. Instruct agent to choose the simplest adequate approach and verify actual target libraries.",
+  "tags": [
+    "prompt",
+    "motion",
+    "gsap",
+    "threejs",
+    "animation"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "GSAP",
+    "Motion",
+    "Three.js"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Animation refinement",
+    "New animated feature"
+  ],
+  "avoid_when": [
+    "Motion as sole communication channel"
+  ],
+  "steps": [
+    "Define UX purpose and trigger.",
+    "Specify start, end, timing, interruption and touch.",
+    "Choose CSS/native first; library only as justified.",
+    "Test rapid repeat, resize, reduced motion and navigation cleanup."
+  ],
+  "examples": [],
+  "animation": null,
+  "prompt_template": "Implement [effect] to achieve [purpose]. Trigger: [event]. Initial/final: [states]. Timing: [duration/ease]. Rapid reversal: [state ownership/cancel]. Touch/mobile: [behavior]. Reduced motion: [equivalent]. Choose [CSS/native/library with justification]. Supply original code, teardown and interaction tests.",
+  "performance": [
+    "Limit offscreen loops and composited layers."
+  ],
+  "accessibility": [
+    "Provide equivalent static/semantic state."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "button-feedback",
+    "scroll-story-gsap",
+    "motion-spring",
+    "reduced-motion"
+  ]
+}

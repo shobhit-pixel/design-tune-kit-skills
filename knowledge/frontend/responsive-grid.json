@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "id": "responsive-grid",
+  "title": "Fluid responsive grid and spacing",
+  "category": "frontend",
+  "subcategory": "layout",
+  "description": "Create responsive layouts based on available space, readable content and stable visual composition.",
+  "explanation": "Use intrinsic sizing, minmax and clamp to scale gutters and headings. Start with a single column, use content-specific breakpoints, and test overflow with long translations. Do not hard-code desktop positions or use zoom as a responsive technique.",
+  "tags": [
+    "responsive",
+    "mobile",
+    "css grid",
+    "layout"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Marketing site",
+    "Dashboard",
+    "Multilingual site"
+  ],
+  "avoid_when": [
+    "Layouts requiring precise print dimensions"
+  ],
+  "steps": [
+    "Set min width and max readable line length.",
+    "Use repeat(auto-fit,minmax(min(100%, min-width),1fr)).",
+    "Add breakpoints only when component content needs them.",
+    "Test at 320, 768 and 1440 CSS px with zoom and long strings."
+  ],
+  "examples": [
+    {
+      "id": "responsive-hero",
+      "path": "examples/web/responsive-hero.html",
+      "language": "html",
+      "license": "MIT",
+      "description": "Self-contained semantic responsive service hero"
+    }
+  ],
+  "animation": null,
+  "prompt_template": null,
+  "performance": [
+    "Avoid resize loops and layout reads per frame."
+  ],
+  "accessibility": [
+    "Maintain reading order.",
+    "Check zoom, focus visibility and touch targets."
+  ],
+  "browser_support": "Check target browser versions and devices; use semantic/static fallback.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "hospital-service-hero",
+    "editorial-grid",
+    "design-tokens"
+  ]
+}

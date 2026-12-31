@@ -1,0 +1,8 @@
+{
+  "name": "designtunekit-react-demo",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "vite build before && vite build after" },
+  "dependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "vite": "^7.0.0" }
+}
