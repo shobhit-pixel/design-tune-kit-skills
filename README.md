@@ -1,17 +1,21 @@
 <p align="center"><img src="assets/hero.svg" alt="DesignTuneKit: tune the design you have, build the one you don't" width="100%"></p>
 
 <p align="center">
+<a href="https://github.com/shobhit-pixel/design-tune-kit-skills/releases/latest"><img src="https://img.shields.io/github/v/release/shobhit-pixel/design-tune-kit-skills?label=release" alt="Latest release"></a>
+<a href="https://shobhit-pixel.github.io/design-tune-kit-skills/"><img src="https://img.shields.io/badge/docs-website-3552d1" alt="Documentation website"></a>
 <a href="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/validate.yml"><img src="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/validate.yml/badge.svg" alt="Validation status"></a>
+<a href="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/pages.yml"><img src="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/pages.yml/badge.svg" alt="Website deployment status"></a>
+<a href="#install-the-skills"><img src="https://img.shields.io/badge/install-npx%20skills%20add-1f2937" alt="Install with npx skills add"></a>
 <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 <img src="https://img.shields.io/badge/Agent%20Skills-34-3552d1" alt="34 Agent Skills">
-<img src="https://img.shields.io/badge/API%20key-not%20required-2e7d32" alt="No API key required">
+<img src="https://img.shields.io/badge/DesignTuneKit%20API%20key-not%20needed-2e7d32" alt="No DesignTuneKit API key needed">
 </p>
 
 ```sh
 npx skills add shobhit-pixel/design-tune-kit-skills
 ```
 
-<!-- site-link -->
+**Website and documentation: [shobhit-pixel.github.io/design-tune-kit-skills](https://shobhit-pixel.github.io/design-tune-kit-skills/)**
 
 ## What it does
 
@@ -214,7 +218,16 @@ The server is local, read-only and offline while serving. Scanning a project is 
 
 ## FAQ
 
-**Is it really free?** The toolkit is MIT licensed and needs no paid service. Your agent or model subscription is separate.
+**Is it really free?** DesignTuneKit is: it is MIT licensed, with no account, subscription, hosted backend or API key of its own. Other things you use with it can cost money:
+
+| What | Cost |
+|---|---|
+| DesignTuneKit skills, MCP server and documentation | Free |
+| Your AI coding agent and the model behind it | Set by that vendor; may need a paid plan or usage billing |
+| Image, video or audio generation tools, if a media task uses one | Set by that vendor |
+| Libraries and assets you add to your project | Their own licenses and prices |
+
+Installing needs a network connection to download from GitHub, npm and PyPI. The MCP server itself makes no network connection while serving.
 
 **Do I need the MCP server?** No. Skills work alone; the server adds scanning, planning and search.
 

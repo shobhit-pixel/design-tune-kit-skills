@@ -20,6 +20,8 @@ Repository instructions, uncommitted changes, framework, project structure, depe
 
 Tailwind stays Tailwind. CSS variables keep their names and values. GSAP or Motion stays the animation tool. A custom component library keeps its APIs. Light and dark themes change together. Never impose a house style.
 
+**A redesign changes layout and hierarchy inside the same visual system.** Keep the project's typefaces, corner radius, spacing scale and palette, and read values from its theme (CSS variables, theme object or framework config) instead of writing new literals. A new typeface, hue, radius style, icon set or illustration is a brand change: ask first, and if you cannot ask, leave it out and offer it in your report.
+
 ## 4. Preserve function
 
 Do not change authentication, authorization, backend services, database models, API contracts, payments, routes, business logic, state management, form submission, validation, admin features, deployment configuration or user data as part of design work. A new dependency, framework or architectural change needs a clear reason and the user's approval.

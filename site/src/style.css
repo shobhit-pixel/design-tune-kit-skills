@@ -23,10 +23,10 @@ section{padding-block:clamp(2.5rem,6vw,4.5rem);border-bottom:1px solid var(--lin
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.25rem}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
-.cmd{display:flex;gap:.5rem;align-items:stretch;margin:.75rem 0}
-.cmd pre{flex:1;min-width:0;margin:0;background:var(--code);color:var(--on-code);border-radius:var(--radius);padding:.85rem 1rem;overflow-x:auto;font:.9rem/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.cmd{display:flex;flex-wrap:wrap;gap:.5rem;align-items:stretch;margin:.75rem 0}
+.cmd pre{flex:1 1 13rem;min-width:0;margin:0;background:var(--code);color:var(--on-code);border-radius:var(--radius);padding:.85rem 1rem;overflow-x:auto;font:.9rem/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
 code{font-family:var(--mono);font-size:.92em}
-table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:.6rem .75rem}.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:.6rem .75rem}.mock .title{margin:0 0 .4rem;font-size:1.1rem;font-weight:700}.scroll{overflow-x:auto}.scroll table{min-width:30rem}.scroll th{overflow-wrap:normal;word-break:normal}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* Signature: one enhancement, three identities */
 .stage{--p-bg:#fff;--p-ink:#14213d;--p-brand:#315f75;--p-radius:8px;--p-font:system-ui,sans-serif}
 .stage[data-project=bakery]{--p-bg:#fff6ec;--p-ink:#3b2418;--p-brand:#a4441f;--p-radius:22px;--p-font:Georgia,serif}
@@ -37,7 +37,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-ali
 .stage[data-state=tuned] .mock{box-shadow:0 18px 45px #0b102033}
 .stage[data-state=tuned] .mock li{border:1px solid color-mix(in srgb,var(--p-brand) 35%,transparent);border-radius:var(--p-radius);padding:.7rem .9rem;margin-bottom:.45rem}
 .stage[data-state=tuned] .mock .act{padding:.6rem 1.1rem;border-radius:var(--p-radius);font-weight:700}
-.stage[data-state=tuned] .mock h3{font-size:1.6rem;letter-spacing:-.02em}
+.stage[data-state=tuned] .mock .title{font-size:1.6rem;letter-spacing:-.02em}
 .mock,.mock li,.mock .act{transition:all .35s var(--ease)}
 .choices{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.75rem}[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px 0 var(--accent)}
 .layers{perspective:900px;height:15rem;position:relative}
