@@ -4,7 +4,7 @@ description: "Plan and build animated titles, diagrams, lower thirds and product
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Motion graphics

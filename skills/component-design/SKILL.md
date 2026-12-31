@@ -4,7 +4,7 @@ description: "Design and enhance reusable components with complete states and st
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Component design

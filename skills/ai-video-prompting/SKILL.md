@@ -4,7 +4,7 @@ description: "Write shot-level prompts for text-to-video and image-to-video mode
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # AI video prompting

@@ -4,7 +4,7 @@ description: "Make layouts work from phones to wide screens with fluid grids, co
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Responsive design

@@ -4,7 +4,7 @@ description: "Use this whenever asked to build or create a website, web page or 
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Website production

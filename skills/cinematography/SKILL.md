@@ -4,7 +4,7 @@ description: "Plan framing, lens, camera movement and lighting for filmed or gen
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Cinematography

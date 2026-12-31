@@ -4,7 +4,7 @@ description: "Plan and mix voice, music, effects and silence. Use for new produc
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Sound design

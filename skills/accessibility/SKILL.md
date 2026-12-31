@@ -4,7 +4,7 @@ description: "Build or repair accessible interfaces: semantics, keyboard, focus,
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Accessibility

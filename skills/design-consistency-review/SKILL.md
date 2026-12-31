@@ -4,7 +4,7 @@ description: "Audit an existing interface for drift in color, type, spacing, rad
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Design consistency review

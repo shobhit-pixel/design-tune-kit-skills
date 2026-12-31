@@ -4,7 +4,7 @@ description: "Refresh a dated but working interface incrementally without rewrit
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # UI modernisation

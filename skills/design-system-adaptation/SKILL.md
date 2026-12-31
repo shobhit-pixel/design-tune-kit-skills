@@ -4,7 +4,7 @@ description: "Infer an existing project's visual system and make new or changed 
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Design system adaptation

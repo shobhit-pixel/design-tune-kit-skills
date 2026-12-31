@@ -4,7 +4,7 @@ description: "Add purposeful animation and scrolling polish to a working website
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Motion enhancement

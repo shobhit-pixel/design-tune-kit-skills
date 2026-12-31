@@ -4,7 +4,7 @@ description: "Use this first whenever asked to improve, restyle, polish, redesig
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Existing project tuning
@@ -31,6 +31,7 @@ Before changing anything, detect the framework, styling system, components, depe
 
 - Default to polish: keep brand, routes, data flow and dependencies.
 - **A redesign changes layout and hierarchy inside the same visual system.** Keep the project's typefaces, corner radius, spacing scale and palette, and read values from its theme (CSS variables, theme object or framework config) instead of writing new literals. A new typeface, hue, radius style, icon set or illustration is a brand change: ask first, and if you cannot ask, leave it out and offer it in your report.
+- **Keep existing motion, control labels and accessible names.** An enhancement adds to them or tunes them. Removing or replacing an existing effect, or renaming a control, needs to be asked for.
 - Never alter auth, APIs, database models, payments, validation or deployment as part of styling.
 - Ask only about scope, brand changes or new dependencies that cannot be inferred.
 - Make the smallest reversible patch that achieves the goal.

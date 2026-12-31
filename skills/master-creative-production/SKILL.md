@@ -4,7 +4,7 @@ description: "Entry point for new creative projects and for improving working we
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Master creative production

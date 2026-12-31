@@ -4,7 +4,7 @@ description: "Animate with native CSS transitions, keyframes and scroll-driven t
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # CSS animation
@@ -51,6 +51,7 @@ Content left at opacity 0 when animation does not run; animating width, height o
 This skill works on its own. When the DesignTuneKit MCP server is connected, call it before writing or editing files. For an existing project, start with `analyze_current_project` (or `analyze_project_snapshot`) and `plan_project_enhancement`. For a new project there is nothing to analyze, so call `search_knowledge` first. Tools for detail: `search_animation_patterns`, `get_animation_recipe`. Related entry IDs:
 
 - `button-feedback`
+- `animated-button-effects`
 - `scroll-story-native`
 - `reduced-motion`
 - `waapi-interruption`

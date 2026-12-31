@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "design-tune-kit"
-version = "1.1.0"
+version = "1.1.1"
 requires-python = ">=3.11"
 dependencies = ["mcp==1.30.0", "pydantic>=2.10,<3"]
 description = "Adaptive creative intelligence and existing-project design tuning for MCP agents"

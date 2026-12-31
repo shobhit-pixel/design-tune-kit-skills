@@ -4,7 +4,7 @@ description: "Use the Motion library (formerly Framer Motion) in React for layou
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Motion for React

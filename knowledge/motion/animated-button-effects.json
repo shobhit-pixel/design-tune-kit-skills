@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "id": "animated-button-effects",
+  "title": "Animated button treatments",
+  "category": "motion",
+  "subcategory": "decorative",
+  "description": "Six glowing button effects for prominent actions: aurora fill, comet border, glass orbs, rising glow, centre bloom and pulse rings.",
+  "explanation": "These are decoration on top of ordinary button feedback. Give one treatment to the main action and quieter ones to others; a screen where everything glows has no hierarchy. Each effect is layered paint behind a real button or link: a moving gradient, an animated conic-gradient border, blurred radial gradients, or rings drawn by pseudo-elements. Text stays on a solid deep colour so contrast does not depend on the animation frame. In an existing project use its palette and radius, and add these only when the user asks for this kind of effect.",
+  "tags": [
+    "button",
+    "microinteraction",
+    "glow",
+    "gradient",
+    "border animation",
+    "hover"
+  ],
+  "difficulty": "intermediate",
+  "industries": [
+    "cross-industry"
+  ],
+  "technologies": [
+    "CSS",
+    "HTML"
+  ],
+  "dependencies": [],
+  "use_cases": [
+    "Landing page call to action",
+    "Creative or developer tool sites",
+    "Voice, record or demo actions that should draw attention"
+  ],
+  "avoid_when": [
+    "Dense dashboards and forms",
+    "Destructive or high-stakes actions",
+    "A brand with a restrained style",
+    "Many such buttons visible at once"
+  ],
+  "steps": [
+    "Pick the single most important action and one treatment for it.",
+    "Keep a real button or link and its accessible name.",
+    "Put effects on pseudo-elements or backgrounds with pointer-events off.",
+    "Run loops only without a reduced-motion preference and make the resting state complete for touch.",
+    "Check text contrast, focus outline and hit area in every theme."
+  ],
+  "examples": [
+    {
+      "id": "button-effects-css",
+      "path": "examples/web/button-effects.css",
+      "language": "css",
+      "license": "MIT",
+      "description": "Six original, dependency-free animated button classes"
+    }
+  ],
+  "animation": {
+    "trigger": "Idle loop, hover, focus and press",
+    "initial": "Finished resting style",
+    "intermediate": "Colour, border light or rings in motion",
+    "final": "Loops; hover effects return on exit",
+    "duration": "0.35-0.5 s hover; 2.4-6 s loops",
+    "delay": "0",
+    "easing": "ease; linear for loops",
+    "stagger": "none",
+    "exit": "Return promptly to base",
+    "interruption": "CSS transitions retarget; loops are independent of the click",
+    "repeated": "Latest input wins; never queue obsolete animations.",
+    "touch": "Press remains available; no hover dependency",
+    "mobile": "Resting loop only; no hover dependency",
+    "reduced_motion": "No loops or movement; static colour and glow",
+    "cost": "Medium: blur and shadow painting",
+    "alternatives": [
+      "Static gradient",
+      "Plain button feedback"
+    ]
+  },
+  "prompt_template": null,
+  "performance": [
+    "Few animated instances at once; blur and box-shadow repaint every frame.",
+    "Prefer translate, rotate and scale; test on a low-end phone."
+  ],
+  "accessibility": [
+    "White on deep colours; check the lightest point of every gradient.",
+    "Keep the focus-visible outline.",
+    "Continuous motion longer than five seconds needs a way to pause it (WCAG 2.2.2)."
+  ],
+  "browser_support": "@property animates the comet border in current browsers; elsewhere the border stays still.",
+  "sources": [],
+  "author": "DesignTuneKit contributors",
+  "license": "MIT",
+  "reuse_restrictions": "Original repository material is MIT; linked assets and third-party works are not included or licensed by this entry.",
+  "research_date": "2026-12-30",
+  "last_verified": null,
+  "verification": "original_guidance",
+  "related": [
+    "button-feedback",
+    "reduced-motion",
+    "waapi-interruption"
+  ]
+}

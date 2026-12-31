@@ -4,7 +4,7 @@ description: "Measure and improve loading, responsiveness and layout stability. 
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Website performance

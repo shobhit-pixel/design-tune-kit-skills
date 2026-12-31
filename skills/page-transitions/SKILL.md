@@ -4,7 +4,7 @@ description: "Add route and view transitions that keep navigation, history and f
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Page transitions

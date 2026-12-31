@@ -34,6 +34,17 @@ class SkillTests(unittest.TestCase):
             run("--only","gsap","--apply");self.assertTrue((Path(d)/".claude/skills/gsap/references/existing-projects.md").is_file())
             self.assertIn("SKIP",run("--only","gsap","--apply"))
 
+class VersionTests(unittest.TestCase):
+    def test_one_version_everywhere(self):
+        read=lambda p:(ROOT/p).read_text(encoding="utf-8")
+        version=re.search(r'^version = "([^"]+)"',read("pyproject.toml"),re.M).group(1)
+        self.assertIn(f'__version__ = "{version}"',read("src/creative_intelligence/__init__.py"))
+        for path in (ROOT/"skills").glob("*/SKILL.md"):
+            self.assertIn(f'version: "{version}"',path.read_text(encoding="utf-8"),path.parent.name)
+        self.assertEqual(re.search(r"^## (\S+)",read("CHANGELOG.md"),re.M).group(1),version)
+        self.assertTrue(read(f"docs/releases/v{version}.md").startswith(f"# DesignTuneKit {version}"))
+        self.assertIn(f"<h3>{version}</h3>",read("site/build.py"))
+
 class PublicBoundaryTests(unittest.TestCase):
     def test_no_research_modules_or_identifiers(self):
         for name in ("src/creative_intelligence/research.py","src/creative_intelligence/research_tools.py","references/source-registry.json","AGENTS.md"):
@@ -43,7 +54,7 @@ class PublicBoundaryTests(unittest.TestCase):
         self.assertTrue(all(not e.sources for e in repo.entries.values()))
         self.assertFalse((ROOT/"data").exists())
         self.assertFalse(hasattr(repo,"coverage"))
-        self.assertEqual(len(repo.entries),46);repo.close()
+        self.assertEqual(len(repo.entries),47);repo.close()
 
 class ProtocolTests(unittest.IsolatedAsyncioTestCase):
     async def test_public_server(self):

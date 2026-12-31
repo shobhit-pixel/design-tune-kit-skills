@@ -1,0 +1,103 @@
+/* Six animated button treatments. Original CSS, no dependencies.
+   Use: <button class="btn btn-aurora">Apply now</button>  (works on <a> too)
+   Rules: white text on deep colours keeps contrast; loops and movement only run without a
+   reduced-motion preference; the resting state already looks finished, so touch needs no hover;
+   the page's :focus-visible outline is left alone. Spend these on one or two actions per view. */
+@property --btn-angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+:is(button, a).btn.btn {
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 44px; padding: .6rem 1.3rem; border: 2px solid transparent; border-radius: 12px;
+  color: #fff; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+:is(button, a).btn:active { scale: .97; }
+
+/* 1. Aurora: colour drifts inside the button, with a matching glow. Main call to action. */
+:is(button, a).btn.btn-aurora {
+  background: linear-gradient(115deg, #b8326a, #6a2bd9, #c2410c, #3552d1, #b8326a) 0 50% / 300% 100%, #6a2bd9;
+  box-shadow: 0 0 18px -2px #b8326a99, inset 0 0 12px #ffffff55;
+}
+:is(button, a).btn.btn-aurora:hover { box-shadow: 0 0 34px 2px #c2410caa, inset 0 0 16px #ffffff77; }
+
+/* 2. Comet: a bright segment travels round the border. Secondary and utility actions. */
+:is(button, a).btn.btn-comet {
+  background: linear-gradient(#0b1020, #0b1020) padding-box,
+    conic-gradient(from var(--btn-angle), #3b2a75 0 55%, #22d3ee, #6a5bff, #f0479a, #3b2a75) border-box;
+    background-color: #0b1020;
+  box-shadow: 0 0 14px -4px #6a5bff;
+}
+:is(button, a).btn.btn-comet:hover { box-shadow: 0 0 22px 0 #22d3ee88; }
+
+/* 3. Orbs: blurred colour moving behind a frosted surface. */
+:is(button, a).btn.btn-orbs { background: #171a3a; overflow: hidden; border-color: #ffffff22; }
+.btn-orbs::before {
+  content: ""; position: absolute; inset: -60% -20%; z-index: -1; filter: blur(12px); opacity: .75;
+  background: radial-gradient(circle at 20% 50%, #3b5bff 0 12%, transparent 26%), radial-gradient(circle at 45% 30%, #0e8f8f 0 10%, transparent 24%),
+    radial-gradient(circle at 70% 70%, #c0267e 0 12%, transparent 26%), radial-gradient(circle at 85% 35%, #7c3aed 0 10%, transparent 24%);
+}
+
+/* 4. Rise: a warm light lifts from the top edge on hover or focus. */
+:is(button, a).btn.btn-rise { background: linear-gradient(100deg, #6b21a8, #3b0a8f) #4c1d95; overflow: hidden; }
+.btn-rise::before {
+  content: ""; position: absolute; left: 5%; right: 5%; top: -110%; height: 140%; z-index: -1; opacity: 0; translate: 0 -30%;
+  background: radial-gradient(ellipse at 50% 60%, #b45309, #a21caf 40%, transparent 70%); filter: blur(8px);
+}
+.btn-rise:is(:hover, :focus-visible)::before { opacity: 1; translate: 0 30%; }
+
+/* 5. Bloom: an outlined pill that fills with light from the centre. */
+:is(button, a).btn.btn-bloom { background: #111527; border: 1px solid #8b93b8; border-radius: 99px; overflow: hidden; }
+.btn-bloom::before {
+  content: ""; position: absolute; inset: 20% 15%; z-index: -1; border-radius: inherit; background: #8a6d00; filter: blur(14px); opacity: .25; scale: .4;
+}
+.btn-bloom:is(:hover, :focus-visible)::before { opacity: 1; scale: 1.5; }
+:is(button, a).btn.btn-bloom:is(:hover, :focus-visible) { box-shadow: 0 0 24px -2px #d9a900aa; }
+
+/* 6. Pulse: rings leave the button, inviting a press. */
+:is(button, a).btn.btn-pulse { background: #4c1d95; border-color: #a855f7; border-radius: 99px; }
+.btn-pulse::before, .btn-pulse::after { content: ""; position: absolute; inset: -2px; z-index: -1; border: 2px solid #a855f7; border-radius: inherit; opacity: 0; pointer-events: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(button, a).btn { transition: box-shadow .35s ease, scale .15s ease; }
+  :is(button, a).btn.btn-aurora { animation: btn-drift 6s linear infinite; }
+  :is(button, a).btn.btn-comet { animation: btn-turn 3s linear infinite; }
+  .btn-orbs::before { animation: btn-orbit 5s ease-in-out infinite alternate; }
+  .btn-orbs:hover::before { animation-duration: 1.6s; }
+  .btn-rise::before, .btn-bloom::before { transition: opacity .4s ease, translate .5s ease, scale .5s ease; }
+  .btn-pulse::before { animation: btn-ring 2.4s ease-out infinite; }
+  .btn-pulse::after { animation: btn-ring 2.4s ease-out 1.2s infinite; }
+}
+@keyframes btn-drift { to { background-position: 300% 50%; } }
+@keyframes btn-turn { to { --btn-angle: 360deg; } }
+@keyframes btn-orbit { from { translate: -14% -8%; rotate: -8deg; } to { translate: 14% 8%; rotate: 8deg; } }
+@keyframes btn-ring { from { opacity: .9; scale: 1; } to { opacity: 0; scale: 1.18 1.45; } }
+
+/* Copy feedback: a chip carrying the copied text. Script positions .copy-chip with transform. */
+.copy-chip {
+  position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; display: flex; align-items: center; gap: .55rem;
+  padding: .45rem .7rem; border: 2px solid transparent; border-radius: 12px; white-space: nowrap; color: #fff;
+  font: 600 .78rem/1.3 ui-monospace, Consolas, monospace; max-width: calc(100vw - 16px); overflow: hidden;
+  background: linear-gradient(#0b1020, #0b1020) padding-box, conic-gradient(from var(--btn-angle), #22d3ee, #6a5bff, #f0479a, #ffb23f, #22d3ee) border-box;
+  box-shadow: 0 12px 34px #0b102066, 0 0 26px #6a5bff99; animation: btn-turn 1.4s linear infinite; transition: opacity .35s, filter .35s;
+}
+.copy-chip b { flex: none; padding: .15rem .45rem; border-radius: 99px; background: #ffb23f; color: #14213d; font-family: system-ui, sans-serif; }
+.copy-chip b::before { content: "\2713  "; }
+.copy-chip span { overflow: hidden; text-overflow: ellipsis; }
+.copy-chip.gone { opacity: 0; filter: blur(6px); }
+
+/* Copied state: green wipes out from the centre and a tick appears. Script adds .copied, then removes it. */
+:is(button, a).btn.btn.btn.copied {
+  background: radial-gradient(closest-side, #15803d 98%, transparent) center / 320% 420% no-repeat, #0b1020;
+  border-color: #4ade80; color: #fff; box-shadow: 0 0 22px -2px #22c55e;
+}
+.cmd button.btn { min-width: 7rem; }
+@media (max-width: 30rem) { .cmd button.btn.btn.btn { min-width: 5.9rem; padding-inline: .45rem; font-size: .8rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  :is(button, a).btn.btn.btn.copied { animation: btn-green .45s ease-out; }
+}
+@keyframes btn-green { from { background-size: 0% 0%, auto; } }
+
+/* The command block is a copy target as well. */
+.cmd pre[title] { cursor: copy; }
+.cmd pre[title]:hover { box-shadow: inset 0 0 0 2px #6a5bff; }
+/* Very narrow screens: the button drops below so the command keeps the full width. */
+@media (max-width: 23rem) { .cmd.cmd.cmd { flex-wrap: wrap; } .cmd.cmd.cmd pre { flex: 1 1 100%; } .cmd.cmd.cmd button { margin-left: auto; min-height: 44px; } }

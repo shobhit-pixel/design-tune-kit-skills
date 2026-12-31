@@ -4,7 +4,7 @@ description: "Plan and produce commercials, explainers and creative video from b
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Video production

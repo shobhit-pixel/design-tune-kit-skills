@@ -4,7 +4,7 @@ description: "Implement interfaces with clear state, semantic markup and maintai
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Frontend engineering

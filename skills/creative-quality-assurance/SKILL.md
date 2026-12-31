@@ -4,7 +4,7 @@ description: "Review a finished or changed website, app or video against its bri
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Creative quality assurance

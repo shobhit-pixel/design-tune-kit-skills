@@ -4,7 +4,7 @@ description: "Tell a story as the user scrolls, with native scrolling preserved.
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Scroll storytelling

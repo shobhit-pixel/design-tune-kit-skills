@@ -4,7 +4,7 @@ description: "Design clear flows, hierarchy, states and copy. Use for new screen
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # UI and UX design

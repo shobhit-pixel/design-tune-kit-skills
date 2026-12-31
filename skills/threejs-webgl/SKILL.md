@@ -4,7 +4,7 @@ description: "Add 3D and shader scenes to websites with fallbacks, resource budg
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Three.js and WebGL

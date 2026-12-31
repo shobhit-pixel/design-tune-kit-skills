@@ -4,7 +4,7 @@ description: "Choose and apply a readable type system: families, scale, rhythm a
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Typography

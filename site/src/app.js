@@ -5,19 +5,74 @@
   const store = { get: () => { try { return localStorage.getItem('dtk-theme'); } catch { return null; } }, set: (v) => { try { localStorage.setItem('dtk-theme', v); } catch { /* storage unavailable */ } } };
   const themeButton = $('#theme');
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  const label = () => { themeButton.textContent = isDark() ? 'Light theme' : 'Dark theme'; };
+  const label = () => { themeButton.setAttribute('aria-label', isDark() ? 'Light theme' : 'Dark theme'); themeButton.classList.toggle('dark', isDark()); };
+  // A page restored by Back may be showing the theme it was left with.
+  addEventListener('pageshow', () => { if (store.get()) root.dataset.theme = store.get(); label(); });
   if (store.get()) root.dataset.theme = store.get();
-  themeButton.addEventListener('click', () => { root.dataset.theme = isDark() ? 'light' : 'dark'; store.set(root.dataset.theme); label(); });
+  themeButton.addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    store.set(next); // saved at once, so leaving the page mid-transition keeps the choice
+    const swap = () => { root.dataset.theme = next; label(); };
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) { swap(); return; }
+    // The new theme spreads out from the switch.
+    const r = themeButton.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    const end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    root.classList.add('theme-switch');
+    const transition = document.startViewTransition(swap);
+    transition.ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${end}px at ${x}px ${y}px)`] }, { duration: 700, easing: 'cubic-bezier(.4,0,.2,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
+    transition.finished.finally(() => root.classList.remove('theme-switch'));
+  });
   label();
 
+  // Native progress and motion; nothing blocks scrolling or keyboard navigation.
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const progress = $('.reading-progress');
+  let frame = 0;
+  const paintProgress = () => {
+    frame = 0;
+    const height = document.documentElement.scrollHeight - innerHeight;
+    const value = height > 0 ? Math.max(0, Math.min(1, scrollY / height)) : 0;
+    if (progress) progress.style.setProperty('--read-progress', String(value));
+  };
+  const queueProgress = () => {
+    if (!motion.matches && !frame) frame = requestAnimationFrame(paintProgress);
+  };
+  if (progress) {
+    addEventListener('scroll', queueProgress, { passive: true });
+    addEventListener('resize', queueProgress, { passive: true });
+    if (motion.addEventListener) motion.addEventListener('change', queueProgress);
+    queueProgress();
+  }
+
+  // On narrow screens the navigation is one scrolling row: keep the current page in view.
+  const nav = $('.top nav'), here = $('.top nav [aria-current=page]');
+  if (nav && here) nav.scrollLeft = here.offsetLeft - nav.offsetLeft - (nav.clientWidth - here.offsetWidth) / 2;
+
+  // A partly clipped link is not scrolled into view by every browser, so do it on keyboard focus.
+  if (nav) nav.addEventListener('focusin', (event) => event.target.scrollIntoView({ block: 'nearest', inline: 'nearest' }));
+
   const status = $('#copy-status');
+
+  // The command itself copies too. It presses its own button, so both behave the same.
+  const press = (pre, x = 0, y = 0) => $('[data-copy]', pre.parentElement)?.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: x, clientY: y }));
+  $$('.cmd pre').forEach((pre) => { pre.title = 'Click to copy'; });
+  document.addEventListener('click', (event) => {
+    const pre = event.target.closest('.cmd pre');
+    if (pre && !String(getSelection())) press(pre, event.clientX, event.clientY); // selecting text by hand still works
+  });
+  document.addEventListener('keydown', (event) => {
+    if ((event.key === 'Enter' || event.key === ' ') && event.target.matches('.cmd pre')) { event.preventDefault(); press(event.target); }
+  });
   document.addEventListener('click', async (event) => {
     const button = event.target.closest('[data-copy]');
     if (!button) return;
     const text = button.dataset.copy || $(button.dataset.from || 'pre', button.closest('.cmd')).textContent;
-    try { await navigator.clipboard.writeText(text); status.textContent = 'Copied to clipboard.'; button.textContent = 'Copied'; }
+    // Keep the size the button had, so nothing around it moves.
+    button.style.width = `${button.offsetWidth}px`;
+    clearTimeout(button.reset);
+    try { await navigator.clipboard.writeText(text); status.textContent = 'Copied to clipboard.'; button.textContent = 'Copied'; button.classList.add('copied'); }
     catch { status.textContent = 'Copy failed. Select the text and copy it manually.'; button.textContent = 'Copy failed'; }
-    setTimeout(() => { button.textContent = button.dataset.label || 'Copy'; }, 1600);
+    button.reset = setTimeout(() => { button.textContent = button.dataset.label || 'Copy'; button.classList.remove('copied'); button.style.width = ''; }, 2500);
   });
 
   // Reveals only apply to content below the first screen.
@@ -34,19 +89,6 @@
     $$(`[data-set^="${key}:"]`, stage).forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
   }));
 
-  // Comparison slider: two stacked captures revealed by a native range input.
-  $$('.compare[data-slider]').forEach((box) => {
-    const [before, after] = $$('figure', box);
-    const range = document.createElement('input');
-    range.type = 'range'; range.min = '0'; range.max = '100'; range.value = '50';
-    range.setAttribute('aria-label', `Reveal after image: ${$('figcaption', after).textContent.replace(': after', '')}`);
-    const update = () => { box.style.setProperty('--cut', `${100 - Number(range.value)}%`); range.setAttribute('aria-valuetext', `${range.value}% after`); };
-    range.addEventListener('input', update);
-    const hint = document.createElement('p'); hint.className = 'hint'; hint.textContent = 'Drag, or use the arrow keys, to reveal more of the after image.';
-    box.classList.add('slider'); box.append(range, hint); update();
-    before.classList.add('under'); after.classList.add('over');
-  });
-
   const list = $('#skills');
   if (list) {
     const cards = $$('.skill', list);
@@ -62,7 +104,9 @@
       $('#count').textContent = `${shown} of ${cards.length} skills`;
     };
     ['#q', '#category', '#agent'].forEach((s) => $(s).addEventListener('input', apply));
-    if (location.hash) $('#q').value = decodeURIComponent(location.hash.slice(1));
+    if (location.hash) {
+      try { $('#q').value = decodeURIComponent(location.hash.slice(1)); } catch { /* invalid fragment: keep the filter blank */ }
+    }
     apply();
   }
 

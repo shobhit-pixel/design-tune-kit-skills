@@ -4,7 +4,7 @@ description: "Turn a brief, or an existing product's identity, into a specific v
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Creative direction

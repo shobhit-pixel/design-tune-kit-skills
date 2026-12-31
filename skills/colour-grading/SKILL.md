@@ -4,7 +4,7 @@ description: "Correct and grade video so shots match and the look serves the sto
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Colour grading

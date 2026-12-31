@@ -4,7 +4,7 @@ description: "Verify behavior, responsive views, accessibility and architecture 
 license: MIT
 metadata:
   category: existing-projects
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Regression verification

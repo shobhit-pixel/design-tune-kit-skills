@@ -4,7 +4,7 @@ description: "Integrate and debug GSAP timelines and ScrollTrigger with clean te
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # GSAP

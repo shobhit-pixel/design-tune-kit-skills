@@ -4,7 +4,7 @@ description: "Design feedback for buttons, toggles, inputs, saves and status cha
 license: MIT
 metadata:
   category: animation
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Microinteractions
@@ -32,6 +32,7 @@ Before changing anything, detect the framework, styling system, components, depe
 - Feedback starts within 100ms; most transitions take 120 to 250ms.
 - Animate transform and opacity, not layout.
 - Keep hover effects behind a hover-capable media query.
+- For glowing or animated button styles (aurora fill, comet border, glass orbs, rising glow, bloom, pulse rings), read the `animated-button-effects` reference. Use them on a few actions, and in an existing project only when asked.
 - Never make completion of an action depend on an animation finishing.
 
 ## Verify
@@ -50,6 +51,7 @@ Feedback only on hover; animations that queue; celebrating routine actions.
 This skill works on its own. When the DesignTuneKit MCP server is connected, call it before writing or editing files. For an existing project, start with `analyze_current_project` (or `analyze_project_snapshot`) and `plan_project_enhancement`. For a new project there is nothing to analyze, so call `search_knowledge` first. Tools for detail: `get_motion_system_guidance`, `get_animation_recipe`. Related entry IDs:
 
 - `button-feedback`
+- `animated-button-effects`
 - `waapi-interruption`
 - `reduced-motion`
 

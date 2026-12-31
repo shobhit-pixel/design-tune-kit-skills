@@ -4,7 +4,7 @@ description: "Structure and pace video edits: story order, cuts, rhythm, caption
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Editing

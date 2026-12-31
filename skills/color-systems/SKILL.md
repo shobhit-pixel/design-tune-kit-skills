@@ -4,7 +4,7 @@ description: "Build or extend semantic color tokens with light and dark themes a
 license: MIT
 metadata:
   category: design
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Color systems

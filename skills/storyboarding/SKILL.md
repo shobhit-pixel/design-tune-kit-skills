@@ -4,7 +4,7 @@ description: "Turn a script or idea into timecoded shot cards and boards. Use fo
 license: MIT
 metadata:
   category: media
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Storyboarding

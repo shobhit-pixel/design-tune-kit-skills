@@ -24,6 +24,8 @@ Tailwind stays Tailwind. CSS variables keep their names and values. GSAP or Moti
 
 ## 4. Preserve function
 
+**Keep existing motion, control labels and accessible names.** An enhancement adds to them or tunes them. Removing or replacing an existing effect, or renaming a control, needs to be asked for.
+
 Do not change authentication, authorization, backend services, database models, API contracts, payments, routes, business logic, state management, form submission, validation, admin features, deployment configuration or user data as part of design work. A new dependency, framework or architectural change needs a clear reason and the user's approval.
 
 ## 5. Workflow
