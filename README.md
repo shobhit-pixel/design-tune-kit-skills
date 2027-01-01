@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/shobhit-pixel/design-tune-kit-skills/releases/latest"><img src="https://img.shields.io/github/v/release/shobhit-pixel/design-tune-kit-skills?label=release" alt="Latest release"></a>
-<a href="https://shobhit-pixel.github.io/design-tune-kit-skills/"><img src="https://img.shields.io/badge/docs-website-3552d1" alt="Documentation website"></a>
+<a href="https://designtunekit.shobhit.tech/"><img src="https://img.shields.io/badge/docs-website-3552d1" alt="Documentation website"></a>
 <a href="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/validate.yml"><img src="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/validate.yml/badge.svg" alt="Validation status"></a>
 <a href="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/pages.yml"><img src="https://github.com/shobhit-pixel/design-tune-kit-skills/actions/workflows/pages.yml/badge.svg" alt="Website deployment status"></a>
 <a href="#install-the-skills"><img src="https://img.shields.io/badge/install-npx%20skills%20add-1f2937" alt="Install with npx skills add"></a>
@@ -15,7 +15,17 @@
 npx skills add shobhit-pixel/design-tune-kit-skills
 ```
 
-**Website and documentation: [shobhit-pixel.github.io/design-tune-kit-skills](https://shobhit-pixel.github.io/design-tune-kit-skills/)**
+**Website and documentation: [designtunekit.shobhit.tech](https://designtunekit.shobhit.tech/)**
+
+### Using ChatGPT or another chat app?
+
+The command above is for a **terminal with Node.js and a supported coding agent**, not a message to a normal AI chatbot. A newly published repository may also be absent from public web search. If your chat cannot open GitHub or run a terminal, use the **[downloadable public chat reference](https://designtunekit.shobhit.tech/chat-guide.md)** instead. It contains all 34 public skill instructions and their supporting Markdown references.
+
+1. Download the Markdown file and attach it to your AI chat.
+2. Paste this prompt: Use the attached DesignTuneKit public reference for this task. Start with master-creative-production, select relevant specialist skills and read their references as needed. If an existing project is provided, inspect it first and preserve its behavior and design tokens unless I explicitly request a redesign. Report only checks you actually performed. Do not claim an installation or MCP connection unless it is verified.
+3. Provide your project files or screenshots if the chat cannot access them.
+
+If the download is unavailable, open the [entry skill directly](https://github.com/shobhit-pixel/design-tune-kit-skills/blob/main/skills/master-creative-production/SKILL.md) and follow the relevant public skill references. Chat-based reference use does not automatically install a skill or connect the local MCP server. Eligible ChatGPT workspaces may use the native Skills upload interface, depending on account settings. No DesignTuneKit API key is needed; the AI product's own limits and billing apply.
 
 ## What it does
 
