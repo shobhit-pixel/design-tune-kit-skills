@@ -21,6 +21,31 @@ def read_skills(root:Path):
         skills.append({"name":path.parent.name,"title":re.search(r"^# (.+)$",text,re.M).group(1),"description":json.loads(field("description")),"category":field("category"),"existing":[l[2:] for l in use.splitlines() if l.startswith("- ")]})
     return skills
 
+CHAT_PROMPT="Use the attached DesignTuneKit public reference for this task. Start with master-creative-production, select relevant specialist skills and read their references as needed. If an existing project is provided, inspect it first and preserve its behavior and design tokens unless I explicitly request a redesign. Report only checks you actually performed. Do not claim an installation or MCP connection unless it is verified."
+
+def build_chat_guide(root:Path):
+    """Bundle only the published skill Markdown and its references for chat-only use."""
+    primary=sorted((root/"skills").glob("*/SKILL.md"))
+    refs={}
+    for path in sorted((root/"skills").glob("*/references/**/*.md")):
+        content=path.read_text(encoding="utf-8")
+        refs.setdefault(content,[]).append(path.relative_to(root).as_posix())
+    lines=["# DesignTuneKit — Chat-compatible public skill reference","",f"Source: {GIT}","License: MIT (included below)","",
+           "## Use without a terminal","",
+           "Attach this file to an AI chat and send the following prompt:","","> "+CHAT_PROMPT,"",
+           f"This file contains all {len(primary)} public skills and {sum(map(len,refs.values()))} reference paths ({len(refs)} unique reference documents).",
+           "This is a task-specific reference, not a permanent installation. Chat-only users may need to provide files or screenshots. Local MCP tools require a separately installed server and compatible client; agent and model pricing may differ.","",
+           "## Skill index",""]
+    lines.extend(f"- `{path.relative_to(root).as_posix()}`" for path in primary)
+    lines.extend(["","## Public skill instructions",""])
+    for path in primary:
+        lines.extend([f"### {path.relative_to(root).as_posix()}","",path.read_text(encoding="utf-8").rstrip(),"","---",""])
+    lines.extend(["## Public supporting references","","Identical public reference files appear once; all original paths are listed.",""])
+    for i,(content,paths) in enumerate(refs.items(),1):
+        lines.extend([f"### Reference {i}: {Path(paths[0]).name}","",*["- `"+p+"`" for p in paths],"",content.rstrip(),"","---",""])
+    lines.extend(["## License","",(root/"LICENSE").read_text(encoding="utf-8").rstrip(),""])
+    return "\n".join(lines)
+
 def command(text,label="Copy"):
     wide="" if label=="Copy" else " wide"  # a long button label gets its own line on narrow screens
     return f'<div class="cmd{wide}"><pre tabindex="0">{esc(text)}</pre><button type="button" class="btn btn-comet" data-copy="" data-label="{label}">{label}</button></div>'
@@ -78,6 +103,7 @@ def build(root:Path,out:Path):
 <h1>Tune the design <br>you have. <span>Build the one <br>you don't.</span></h1>
 <p class="lede">{len(skills)} design, frontend and motion skills for AI coding agents. Improve an existing app or build something original, without losing the project's identity.</p>
 {command(f"npx skills add {REPO}")}
+<p><a class="text-link" href="start.html#chat">Using ChatGPT or another AI chat? No terminal needed →</a></p>
 <div class="hero-actions"><a class="button btn btn-aurora" href="start.html">Get started <span aria-hidden="true">↗</span></a><a class="secondary-link btn btn-pulse" href="skills.html">Explore the skills <span aria-hidden="true">→</span></a></div>
 </div>
 <div class="hero-visual">
@@ -108,6 +134,7 @@ def build(root:Path,out:Path):
     data={"repo":REPO,"server":server_commands(),"agents":mcp_commands()}
     options="".join(f'<option value="{k}">{v}</option>' for k,v in AGENTS.items())
     start=f"""<section class="page-intro setup-intro"><p class="eyebrow">SETUP</p><h1>Get started</h1><p class="lede">Pick your agent, operating system and setup. Skills need Node.js 22.20 or newer for the installer. The optional server needs Python 3.11 or newer and Git.</p>
+<p>Using regular AI chat rather than a coding agent? <a href="start.html#chat">Use the downloadable chat reference</a>.</p>
 <div id="guide"><div class="filters"><label>AI agent<select id="g-agent">{options}</select></label><label>Operating system<select id="g-os"><option value="windows">Windows (PowerShell)</option><option value="macos">macOS</option><option value="linux">Linux</option></select></label><label>Setup<select id="g-mode"><option value="skills">Skills only</option><option value="mcp">Skills and local MCP server</option></select></label></div>
 <h2>1. Install the skills</h2><div class="cmd"><pre id="cmd-skills" tabindex="0"></pre><button type="button" class="btn btn-comet" data-copy="">Copy</button></div>
 <p>Run it in your project folder. Add <code>--global</code> to install for your user account instead.</p><p><strong>Check:</strong> <span id="verify-skills"></span></p>
@@ -116,6 +143,7 @@ def build(root:Path,out:Path):
 <p id="mcp-none" hidden>We have not verified a current MCP configuration for this agent, so none is shown. Follow its own documentation for a local stdio server with the Python path and <code>run_server.py</code>.</p>
 <p><strong>Check:</strong> ask your agent to call <code>search_knowledge</code> for "reduced motion".</p></div></div>
 <noscript><p>Enable JavaScript for the interactive guide, or run:</p>{command(f"npx skills add {REPO}")}</noscript></section>
+<section id="chat" class="panel"><h2>Use in an AI chat — no terminal needed</h2><p>Regular ChatGPT or another chat app may not be able to run <code>npx</code> or access a newly published GitHub repository through search. Download the complete public reference, attach it to your chat and paste the prompt below. This is reference-based use, not native skill installation or a connected MCP server.</p><p><a class="button btn btn-aurora" href="chat-guide.md" download>Download chat reference</a> <a class="text-link" href="{GIT}/blob/main/skills/master-creative-production/SKILL.md">Read the entry skill ↗</a></p>{command(CHAT_PROMPT,"Copy chat prompt")}<p>For supported ChatGPT workspaces, use the native Skills upload interface instead. Availability depends on your account and workspace settings.</p></section>
 <section><h2>Update and remove</h2>{command("npx skills update")}{command("npx skills list")}{command("npx skills remove")}<p>The remove command lets you choose which skills to take out.</p></section>"""
     guide_json=json.dumps(data).replace("<","\\u003c")
     pages["start.html"]=("Get started","Tested installation commands for skills and the optional local MCP server.",start,f'<script type="application/json" id="guide-data">{guide_json}</script>\n')
@@ -153,6 +181,7 @@ def build(root:Path,out:Path):
     pages["docs.html"]=("Documentation","Usage, compatibility, troubleshooting, privacy and changelog.",docs,"")
     for name,(title,description,body,extra) in pages.items():
         (out/name).write_text(page(name,title,description,body,extra),encoding="utf-8",newline="\n")
+    (out/"chat-guide.md").write_text(build_chat_guide(root),encoding="utf-8",newline="\n")
     (out/".nojekyll").write_text("")
     print(f"Built {len(pages)} pages with {len(skills)} skills into {out}")
 
