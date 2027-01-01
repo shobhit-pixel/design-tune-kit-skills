@@ -103,7 +103,7 @@ def build(root:Path,out:Path):
 <h1>Tune the design <br>you have. <span>Build the one <br>you don't.</span></h1>
 <p class="lede">{len(skills)} design, frontend and motion skills for AI coding agents. Improve an existing app or build something original, without losing the project's identity.</p>
 {command(f"npx skills add {REPO}")}
-<p><a class="text-link" href="start.html#chat">Using ChatGPT or another AI chat? No terminal needed →</a></p>
+<p><a class="secondary-link" href="start.html#chat">Using ChatGPT or another AI chat? No terminal needed →</a></p>
 <div class="hero-actions"><a class="button btn btn-aurora" href="start.html">Get started <span aria-hidden="true">↗</span></a><a class="secondary-link btn btn-pulse" href="skills.html">Explore the skills <span aria-hidden="true">→</span></a></div>
 </div>
 <div class="hero-visual">
